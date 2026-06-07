@@ -1,0 +1,1501 @@
+age,gender,temperature,bp,sugar,weight,fever,cough,headache,fatigue,body_pain,vomiting,nausea,dizziness,disease
+29,Female,98.8,Normal,Normal,72.5,0,0,1,0,0,1,0,1,Migraine
+49,Female,104.5,Elevated,Prediabetic,62.2,1,1,1,1,1,0,0,1,Dengue
+60,Female,104.1,Elevated,Prediabetic,95.7,1,0,1,0,1,0,0,0,Dengue
+32,Female,104.7,Normal,Normal,53.0,1,1,0,1,1,0,0,1,Viral Fever
+66,Female,102.4,Normal,Normal,78.4,1,1,1,1,0,0,1,0,Flu
+65,Female,105.1,Normal,Diabetic,52.6,1,0,1,1,1,1,1,0,Typhoid
+32,Male,98.7,Elevated,Diabetic,77.2,0,0,1,1,0,0,0,0,Diabetes
+65,Female,102.8,Elevated,Normal,49.4,1,0,0,1,1,0,0,0,Viral Fever
+77,Female,105.5,Elevated,Prediabetic,59.5,1,0,1,1,0,0,0,1,Typhoid
+39,Male,100.0,Normal,Prediabetic,88.3,0,1,0,1,1,0,0,0,Common Cold
+26,Female,100.2,High,Diabetic,70.1,0,0,1,0,1,1,1,0,Gastritis
+38,Female,100.0,Normal,Prediabetic,93.4,1,1,0,1,0,0,0,0,Common Cold
+80,Male,103.9,Normal,Normal,83.5,1,0,0,1,0,1,1,0,Flu
+67,Female,99.8,Normal,Normal,68.5,0,0,1,1,1,1,1,1,Migraine
+49,Female,98.9,Normal,Prediabetic,85.9,0,0,1,1,0,1,1,1,Migraine
+38,Female,104.9,Elevated,Normal,58.9,1,0,0,1,1,0,0,1,Typhoid
+63,Female,103.8,Normal,Normal,51.6,1,0,1,1,1,1,1,1,Dengue
+33,Female,103.8,Normal,Normal,65.5,1,0,0,1,1,1,1,0,Typhoid
+59,Female,104.4,Elevated,Normal,74.2,1,0,1,1,1,0,1,0,Dengue
+15,Male,105.2,Normal,Diabetic,71.2,1,0,1,1,1,1,1,0,Dengue
+51,Male,98.8,High,Normal,85.6,0,0,1,1,0,0,0,0,Hypertension
+28,Female,103.4,Normal,Normal,67.7,1,0,1,1,1,0,0,0,Viral Fever
+26,Male,98.7,Normal,Normal,84.0,0,0,1,1,0,1,0,0,Migraine
+23,Male,99.7,Normal,Normal,72.3,1,1,0,1,1,0,0,0,Common Cold
+7,Male,100.2,Normal,Normal,42.1,0,1,1,1,0,0,0,0,Common Cold
+69,Female,102.6,Normal,Normal,85.2,1,0,0,1,0,0,0,1,Viral Fever
+33,Female,99.4,Elevated,Normal,64.6,1,0,0,1,0,0,1,0,Gastritis
+71,Male,103.5,Elevated,Diabetic,73.9,1,0,1,1,0,1,1,0,Typhoid
+45,Male,99.9,Normal,Normal,93.0,1,1,0,0,0,1,0,0,Common Cold
+51,Male,99.3,Elevated,Normal,51.9,0,0,1,1,0,0,0,0,Migraine
+64,Female,99.8,Normal,Normal,79.9,1,1,1,1,1,0,0,0,Common Cold
+10,Male,103.9,Normal,Prediabetic,27.8,1,1,1,1,1,0,0,1,Viral Fever
+70,Male,103.8,Normal,Prediabetic,64.8,1,1,1,1,1,1,1,1,Dengue
+62,Female,98.6,High,Normal,82.2,0,0,1,0,0,1,0,1,Hypertension
+67,Female,98.6,Normal,Diabetic,80.6,0,0,0,1,0,0,0,1,Diabetes
+31,Female,99.2,Normal,Normal,59.3,0,0,0,0,0,1,1,0,Gastritis
+55,Female,99.3,Normal,Normal,78.3,0,0,1,0,1,0,0,0,Common Cold
+62,Female,100.0,Elevated,Normal,75.6,1,0,0,1,0,1,1,0,Gastritis
+66,Male,98.9,Normal,Normal,57.6,0,1,1,0,0,0,0,0,Common Cold
+46,Male,99.9,Normal,Normal,92.8,0,0,1,0,1,1,0,1,Migraine
+34,Male,100.5,Normal,Diabetic,73.6,1,1,1,0,1,0,0,0,Common Cold
+55,Female,99.1,Normal,Normal,52.2,0,1,0,1,0,0,0,0,Common Cold
+83,Male,99.0,High,Diabetic,67.7,1,0,0,1,1,0,0,1,Hypertension
+11,Female,99.1,Elevated,Normal,46.7,0,1,1,1,0,0,0,0,Common Cold
+27,Female,102.8,Normal,Normal,73.0,1,1,1,1,0,0,0,1,Viral Fever
+30,Female,99.7,Elevated,Diabetic,50.7,0,0,0,0,0,0,0,0,Diabetes
+44,Female,99.3,Very High,Normal,97.5,0,1,1,0,0,0,1,0,Hypertension
+41,Female,98.7,Normal,Normal,58.7,1,0,1,1,1,0,0,1,Migraine
+13,Male,103.7,High,Normal,73.3,1,1,1,1,1,0,1,0,Viral Fever
+18,Female,106.0,Normal,Normal,74.3,1,0,0,1,0,0,1,0,Typhoid
+25,Male,101.3,Elevated,Normal,76.7,1,1,1,1,1,1,0,0,Flu
+49,Male,98.8,Elevated,Diabetic,90.6,0,0,0,0,0,0,1,0,Diabetes
+15,Female,100.2,Normal,Normal,69.9,0,1,0,1,1,1,0,0,Common Cold
+58,Female,105.3,Normal,Normal,55.0,1,0,1,1,1,0,1,1,Dengue
+67,Male,103.2,Elevated,Normal,49.8,1,1,1,1,1,0,1,0,Flu
+45,Male,98.8,High,Prediabetic,65.6,0,0,1,0,0,0,0,0,Hypertension
+66,Female,99.4,Normal,Diabetic,62.4,1,0,1,0,0,1,1,1,Gastritis
+5,Male,101.8,Normal,Prediabetic,42.5,1,1,0,1,1,0,0,0,Flu
+17,Female,99.5,Normal,Normal,65.3,0,0,0,1,0,0,0,1,Migraine
+20,Male,103.8,Normal,Normal,79.9,1,0,1,1,1,0,0,0,Dengue
+59,Female,102.9,Normal,Normal,52.9,1,1,1,1,1,0,0,1,Viral Fever
+53,Female,99.8,High,Diabetic,85.3,0,0,1,0,0,0,1,0,Diabetes
+21,Male,105.0,Normal,Prediabetic,51.4,1,0,1,1,1,0,0,1,Dengue
+17,Female,100.1,Normal,Normal,72.8,1,1,1,1,1,0,0,1,Common Cold
+52,Male,98.9,Normal,Normal,89.1,0,1,1,1,0,0,0,0,Common Cold
+6,Female,104.0,Normal,Normal,20.0,1,1,1,1,1,0,0,0,Flu
+31,Female,103.6,Normal,Normal,67.1,1,0,1,1,0,1,0,1,Dengue
+61,Female,99.3,High,Diabetic,95.0,0,0,0,1,0,0,0,0,Hypertension
+65,Male,99.9,Normal,Normal,61.6,0,0,0,1,0,1,1,0,Gastritis
+45,Female,103.7,Normal,Normal,96.3,1,0,1,1,1,0,0,0,Viral Fever
+77,Male,104.3,Normal,Prediabetic,50.4,1,0,1,1,1,1,1,1,Typhoid
+74,Female,98.7,High,Prediabetic,73.8,0,0,0,1,1,0,1,0,Hypertension
+30,Male,99.8,Normal,Diabetic,55.6,0,0,1,0,0,0,1,0,Gastritis
+70,Male,103.8,Elevated,Prediabetic,62.2,1,1,1,1,1,0,0,0,Dengue
+36,Female,105.8,Elevated,Normal,99.2,1,0,1,1,1,1,1,1,Typhoid
+60,Female,99.4,Elevated,Diabetic,71.2,0,0,0,1,0,1,0,0,Diabetes
+17,Male,103.4,Elevated,Normal,66.0,1,1,1,0,0,0,0,1,Flu
+77,Female,101.6,Normal,Normal,59.5,1,1,1,1,1,0,1,1,Flu
+30,Female,101.9,Normal,Normal,64.3,1,1,1,1,0,1,1,1,Flu
+37,Male,103.2,Normal,Normal,64.2,1,1,1,0,0,0,1,0,Viral Fever
+61,Female,99.4,High,Normal,58.8,1,0,1,0,0,1,0,1,Hypertension
+59,Female,99.7,Normal,Normal,79.8,0,0,1,0,0,0,1,0,Gastritis
+37,Male,104.5,Normal,Normal,58.9,1,0,1,1,1,1,0,1,Dengue
+19,Male,105.4,Normal,Prediabetic,56.1,1,0,1,1,1,1,1,1,Typhoid
+39,Female,98.7,High,Normal,86.9,0,0,1,1,0,0,0,0,Hypertension
+47,Female,99.2,Normal,Diabetic,65.3,0,0,0,0,0,0,0,0,Diabetes
+37,Female,106.0,Normal,Diabetic,55.2,1,1,1,0,1,1,1,0,Typhoid
+68,Female,98.7,Normal,Normal,58.9,0,1,1,0,1,0,0,1,Common Cold
+65,Female,103.9,Elevated,Normal,58.8,1,0,1,1,1,0,1,0,Dengue
+42,Female,99.0,High,Diabetic,62.8,0,0,0,1,1,0,0,0,Hypertension
+78,Female,99.8,Normal,Diabetic,79.8,0,0,1,0,0,0,1,0,Diabetes
+70,Male,104.7,Elevated,Normal,47.3,1,1,0,0,1,0,0,0,Viral Fever
+27,Male,100.4,Normal,Normal,56.5,1,1,1,1,1,0,1,0,Common Cold
+47,Male,99.5,Normal,Normal,64.8,0,0,0,0,0,0,1,1,Gastritis
+59,Male,99.1,Very High,Prediabetic,75.4,0,0,1,0,1,0,0,1,Hypertension
+53,Female,100.4,Normal,Normal,87.4,0,0,1,0,1,1,1,0,Gastritis
+69,Female,104.1,High,Prediabetic,71.2,1,1,1,1,1,1,0,0,Dengue
+64,Female,102.1,Normal,Normal,58.3,1,0,1,1,0,0,1,0,Viral Fever
+32,Male,100.0,Normal,Normal,61.0,0,1,0,0,1,0,0,0,Common Cold
+62,Male,99.1,High,Normal,52.2,0,0,1,0,1,0,0,1,Hypertension
+46,Female,100.0,High,Normal,50.6,1,1,0,0,1,0,0,0,Common Cold
+27,Male,104.2,Normal,Normal,89.2,1,0,0,1,1,0,0,0,Dengue
+42,Female,98.7,Normal,Normal,71.6,0,1,0,1,1,0,0,0,Common Cold
+34,Male,103.2,Normal,Normal,60.5,1,0,1,1,0,0,0,0,Flu
+55,Male,99.7,Normal,Normal,94.0,0,0,0,0,1,0,1,0,Gastritis
+53,Male,99.3,Normal,Diabetic,69.0,0,0,1,1,0,0,0,1,Diabetes
+51,Female,99.0,High,Normal,50.7,0,0,1,0,0,0,0,0,Hypertension
+13,Female,104.8,High,Normal,58.5,1,0,0,1,1,0,0,0,Typhoid
+62,Male,102.8,Normal,Prediabetic,65.0,1,1,1,1,1,0,0,1,Flu
+18,Female,99.6,Normal,Normal,79.5,0,0,1,0,1,0,1,0,Migraine
+83,Female,98.9,High,Normal,80.6,0,0,0,0,1,1,0,0,Hypertension
+27,Male,99.5,Normal,Diabetic,50.5,0,1,1,1,0,0,0,0,Common Cold
+50,Male,99.9,Elevated,Normal,52.0,1,1,1,1,0,0,0,0,Common Cold
+33,Female,104.3,Normal,Normal,62.0,1,1,1,0,1,0,1,1,Viral Fever
+18,Female,98.8,Normal,Normal,54.9,1,1,1,0,0,0,0,0,Common Cold
+23,Female,100.4,Normal,Normal,74.0,0,1,1,1,0,0,0,1,Common Cold
+45,Female,99.2,Normal,Normal,97.1,0,0,1,0,0,1,1,0,Gastritis
+61,Female,105.4,Elevated,Normal,89.9,1,0,1,1,1,0,1,0,Typhoid
+64,Female,102.3,Normal,Normal,80.7,1,1,1,1,1,0,0,1,Flu
+66,Male,103.9,Normal,Normal,58.4,1,1,1,1,1,0,0,1,Flu
+33,Female,104.5,High,Diabetic,75.6,1,1,1,1,1,0,1,1,Viral Fever
+56,Female,98.8,High,Normal,54.0,0,1,0,0,0,0,0,0,Hypertension
+40,Female,104.5,Elevated,Diabetic,92.7,1,1,0,1,1,1,0,1,Dengue
+24,Male,99.2,Elevated,Prediabetic,67.6,0,1,0,1,0,0,0,0,Common Cold
+58,Female,99.1,Normal,Normal,93.8,0,1,1,1,0,1,0,1,Common Cold
+69,Female,99.1,Very High,Diabetic,62.5,0,0,1,1,0,0,0,1,Hypertension
+66,Female,99.8,Normal,Normal,50.0,1,1,1,0,0,0,0,0,Common Cold
+40,Male,99.7,Normal,Diabetic,65.5,0,0,0,0,1,1,1,0,Gastritis
+40,Male,99.4,Normal,Normal,63.8,0,0,0,0,1,0,1,0,Gastritis
+21,Female,99.7,Normal,Diabetic,67.5,0,1,0,0,0,1,1,0,Gastritis
+32,Male,99.7,Normal,Normal,79.3,0,0,1,0,0,0,1,1,Migraine
+65,Male,99.9,Normal,Normal,60.1,1,0,1,0,1,1,1,0,Migraine
+28,Female,99.0,Normal,Normal,84.2,0,0,0,0,1,0,1,0,Gastritis
+71,Female,104.2,High,Normal,65.6,1,0,0,1,1,0,1,0,Typhoid
+20,Male,98.6,Normal,Normal,96.7,0,1,1,1,0,0,0,0,Common Cold
+26,Female,103.9,Normal,Normal,69.0,1,1,0,1,1,0,0,0,Viral Fever
+75,Male,99.0,Elevated,Diabetic,55.9,0,0,0,0,0,1,0,0,Gastritis
+29,Female,104.9,Normal,Normal,51.2,1,0,1,1,1,1,1,1,Dengue
+21,Female,103.2,Normal,Normal,93.9,1,1,1,1,1,0,0,0,Flu
+32,Male,100.2,Normal,Normal,74.0,0,1,1,0,1,0,0,0,Common Cold
+24,Male,101.2,Normal,Normal,87.8,1,1,1,1,0,0,0,0,Flu
+22,Male,99.1,High,Normal,84.2,0,0,1,0,0,1,1,0,Gastritis
+56,Male,104.1,Elevated,Normal,97.5,1,0,1,1,1,0,0,0,Dengue
+54,Male,98.7,High,Diabetic,52.7,0,0,1,1,0,0,0,1,Hypertension
+48,Male,102.3,High,Normal,74.9,1,1,1,1,1,0,0,0,Flu
+27,Female,100.5,Normal,Normal,52.2,0,0,0,0,1,1,0,0,Gastritis
+20,Female,98.9,Normal,Prediabetic,90.1,1,1,1,0,0,0,0,1,Common Cold
+15,Female,99.5,Normal,Prediabetic,45.9,0,0,1,0,0,0,0,0,Migraine
+55,Male,102.7,Elevated,Diabetic,92.1,1,1,0,0,1,0,0,0,Viral Fever
+62,Male,105.4,Normal,Normal,63.3,1,0,0,1,1,1,1,0,Typhoid
+32,Male,100.3,Normal,Prediabetic,63.0,0,0,0,1,1,1,0,1,Gastritis
+32,Male,102.6,Normal,Normal,50.7,1,1,1,1,1,0,0,0,Flu
+68,Female,99.2,Normal,Diabetic,64.2,0,0,1,0,0,0,0,1,Diabetes
+38,Male,103.2,Normal,Normal,89.0,1,0,1,0,1,1,0,0,Dengue
+50,Male,105.1,High,Prediabetic,51.7,1,0,1,1,1,1,1,0,Typhoid
+70,Male,103.7,Normal,Diabetic,68.0,1,1,1,1,1,0,0,1,Flu
+27,Male,99.6,High,Normal,60.4,0,0,0,0,0,1,1,0,Gastritis
+42,Male,104.1,Elevated,Normal,69.2,1,0,1,1,1,1,1,1,Dengue
+75,Female,99.1,High,Normal,46.8,0,0,1,1,1,0,0,0,Hypertension
+73,Female,99.6,Elevated,Normal,85.7,0,0,0,0,0,0,1,0,Gastritis
+68,Female,99.2,Normal,Normal,62.9,0,0,0,0,1,1,1,1,Gastritis
+14,Male,99.0,Normal,Normal,61.6,0,1,1,1,0,0,0,0,Common Cold
+18,Male,103.0,Normal,Prediabetic,55.6,1,0,1,1,1,0,0,0,Dengue
+20,Female,98.9,Normal,Normal,89.1,1,0,0,1,0,1,1,0,Gastritis
+49,Male,99.4,Normal,Normal,84.3,0,0,1,1,1,0,1,0,Migraine
+31,Male,104.4,Elevated,Diabetic,51.0,1,0,1,1,0,0,1,0,Typhoid
+57,Male,99.0,Normal,Prediabetic,56.3,0,1,1,1,1,0,1,0,Common Cold
+49,Male,105.5,High,Normal,53.1,1,0,1,0,1,1,0,1,Typhoid
+46,Male,99.4,Normal,Normal,56.9,1,1,1,0,0,1,1,1,Gastritis
+54,Female,104.2,High,Normal,53.9,1,0,1,0,1,0,0,1,Dengue
+34,Male,100.3,Elevated,Normal,53.3,0,0,0,1,0,1,1,0,Gastritis
+57,Female,100.2,Normal,Normal,84.0,1,0,0,1,0,1,0,0,Gastritis
+70,Female,99.3,Normal,Normal,82.5,0,1,1,1,0,0,0,0,Common Cold
+58,Female,103.0,Normal,Normal,76.6,1,1,1,1,0,0,1,1,Flu
+71,Female,101.0,High,Normal,48.9,1,1,0,1,1,0,0,0,Flu
+42,Male,103.1,Elevated,Normal,87.9,1,0,0,1,1,0,1,0,Viral Fever
+77,Female,99.2,High,Diabetic,58.8,0,0,0,1,0,0,1,0,Diabetes
+39,Male,98.6,Normal,Normal,69.1,0,1,0,0,0,0,0,0,Common Cold
+49,Female,104.7,Normal,Normal,56.7,1,1,1,1,1,1,0,0,Dengue
+57,Male,104.2,Normal,Diabetic,83.1,1,0,1,1,1,0,0,0,Dengue
+42,Male,103.8,Normal,Normal,57.7,1,1,1,1,1,0,1,0,Dengue
+33,Female,104.0,High,Diabetic,52.9,0,0,0,1,0,0,0,0,Typhoid
+61,Female,99.7,Elevated,Normal,89.9,0,0,1,0,1,1,0,0,Migraine
+70,Female,104.4,High,Normal,85.2,1,0,1,1,0,1,1,1,Viral Fever
+61,Male,101.7,Normal,Normal,70.0,1,1,1,1,1,0,0,0,Flu
+21,Male,103.3,Elevated,Normal,82.0,1,1,1,1,1,0,0,0,Flu
+75,Female,102.8,Normal,Diabetic,56.6,1,1,1,1,1,0,0,0,Flu
+67,Female,104.7,Elevated,Diabetic,61.1,1,0,0,1,1,1,1,1,Typhoid
+51,Female,104.1,Elevated,Normal,94.2,1,0,1,0,1,0,1,0,Typhoid
+46,Male,102.4,Normal,Normal,85.5,0,1,1,1,1,0,0,0,Flu
+51,Male,99.7,High,Diabetic,83.8,0,0,1,1,1,1,1,1,Diabetes
+13,Female,104.9,Elevated,Normal,62.6,1,0,1,1,1,0,1,1,Viral Fever
+65,Male,98.7,Normal,Diabetic,64.5,0,0,0,1,0,0,0,0,Diabetes
+38,Female,98.6,Normal,Normal,70.6,0,0,0,0,1,1,1,1,Gastritis
+36,Female,103.9,Elevated,Normal,52.9,1,0,1,1,1,1,0,1,Dengue
+24,Female,100.0,Normal,Normal,91.5,1,1,1,1,0,0,0,0,Common Cold
+10,Male,104.0,Normal,Prediabetic,44.4,1,0,1,1,1,1,0,0,Dengue
+12,Male,103.8,Normal,Normal,48.4,1,0,0,1,1,0,1,0,Dengue
+59,Male,99.6,Normal,Prediabetic,75.3,0,1,0,0,1,0,0,0,Common Cold
+31,Female,104.5,Normal,Diabetic,60.0,1,0,1,1,1,0,0,0,Viral Fever
+8,Male,103.4,Normal,Normal,28.2,1,1,1,1,1,0,0,0,Flu
+26,Male,99.9,Elevated,Prediabetic,87.8,1,1,1,0,0,0,0,0,Common Cold
+57,Male,103.6,Normal,Normal,58.6,1,0,1,1,1,1,0,1,Viral Fever
+44,Female,102.6,Elevated,Normal,64.9,1,0,0,1,0,0,0,1,Viral Fever
+49,Female,99.2,Elevated,Diabetic,62.1,0,0,1,1,0,1,0,1,Diabetes
+29,Female,98.6,Normal,Normal,56.1,0,1,1,1,0,0,1,0,Common Cold
+33,Female,99.1,Elevated,Diabetic,95.3,0,0,1,1,1,0,0,0,Diabetes
+34,Male,103.7,Normal,Prediabetic,59.2,1,0,1,1,1,0,1,0,Viral Fever
+28,Male,103.7,Normal,Prediabetic,97.0,1,0,1,1,1,1,0,1,Typhoid
+41,Female,103.3,Normal,Normal,55.1,1,1,1,1,1,0,0,1,Flu
+54,Male,98.7,Elevated,Diabetic,97.2,0,0,1,1,0,1,0,1,Diabetes
+17,Female,102.4,Normal,Normal,67.2,1,1,1,1,1,0,1,0,Flu
+54,Female,99.3,High,Diabetic,66.1,0,0,0,0,0,1,0,0,Diabetes
+54,Male,98.9,High,Prediabetic,97.6,0,0,1,0,1,0,0,1,Hypertension
+13,Male,104.5,Normal,Normal,54.0,1,0,1,1,1,1,1,0,Typhoid
+23,Male,103.8,High,Normal,81.8,1,1,1,1,1,0,1,0,Dengue
+35,Male,99.8,Elevated,Normal,54.5,0,1,1,0,1,0,0,0,Common Cold
+24,Female,102.7,High,Normal,77.3,1,1,1,1,1,0,0,0,Flu
+12,Male,104.0,Normal,Normal,57.1,1,1,1,1,1,0,0,1,Viral Fever
+42,Female,104.4,Elevated,Normal,94.8,1,0,0,1,1,0,1,1,Dengue
+57,Male,105.8,Elevated,Normal,97.2,1,0,1,1,1,1,0,0,Typhoid
+41,Male,104.6,Normal,Diabetic,56.8,1,0,1,1,0,0,0,1,Viral Fever
+15,Female,102.7,Normal,Prediabetic,59.2,1,0,1,1,1,0,0,0,Viral Fever
+65,Female,99.0,Normal,Normal,68.2,0,0,0,0,0,1,0,1,Gastritis
+19,Male,102.2,Elevated,Diabetic,94.7,1,1,1,1,1,0,0,0,Flu
+70,Female,99.5,Normal,Normal,56.0,0,0,1,1,0,1,0,1,Migraine
+55,Male,98.9,Normal,Diabetic,79.9,0,0,0,0,1,0,1,0,Diabetes
+20,Male,104.7,High,Normal,56.7,1,1,1,1,1,0,0,0,Viral Fever
+50,Male,103.7,Normal,Normal,91.1,1,0,1,1,1,0,0,0,Dengue
+52,Female,103.1,Elevated,Normal,77.9,1,1,1,1,0,0,0,0,Viral Fever
+50,Male,104.9,Elevated,Diabetic,97.3,1,0,1,0,0,0,0,0,Viral Fever
+36,Male,98.6,High,Normal,66.3,0,0,0,0,0,0,0,1,Hypertension
+54,Male,103.6,Normal,Normal,64.6,1,1,1,1,1,0,0,1,Flu
+56,Female,100.2,High,Prediabetic,73.8,0,0,0,1,1,1,1,0,Gastritis
+76,Female,103.6,Elevated,Normal,88.4,1,0,1,1,1,1,0,0,Typhoid
+66,Male,99.1,Normal,Normal,83.6,0,0,0,1,0,0,1,0,Gastritis
+62,Male,104.6,Normal,Prediabetic,70.3,1,0,1,1,1,0,1,1,Typhoid
+17,Male,103.8,Elevated,Normal,60.7,1,0,1,1,1,1,0,0,Dengue
+56,Male,104.4,Normal,Prediabetic,97.8,1,0,1,1,1,1,1,0,Typhoid
+16,Female,102.6,Normal,Normal,61.4,1,1,1,1,1,0,0,0,Flu
+11,Male,99.8,Normal,Normal,24.5,1,0,0,0,1,0,0,0,Common Cold
+22,Male,104.1,Normal,Normal,89.4,1,0,1,1,1,1,1,1,Typhoid
+57,Male,99.6,High,Diabetic,59.5,0,0,0,1,0,0,0,0,Diabetes
+59,Female,99.2,Normal,Normal,66.0,0,1,0,0,0,1,1,0,Gastritis
+64,Female,103.8,High,Diabetic,81.0,1,0,1,1,1,0,0,1,Typhoid
+31,Female,104.2,Normal,Normal,61.8,1,1,0,1,1,0,0,0,Viral Fever
+41,Female,99.5,Normal,Normal,55.1,0,0,0,1,0,0,0,0,Common Cold
+56,Male,102.1,Elevated,Normal,96.5,1,0,0,1,1,0,0,0,Viral Fever
+60,Female,98.9,Normal,Normal,95.0,0,0,0,0,0,1,1,0,Gastritis
+23,Female,103.1,Normal,Normal,80.1,1,1,1,1,1,1,0,0,Flu
+60,Female,98.9,High,Normal,76.8,1,0,1,1,0,0,0,0,Hypertension
+51,Male,99.5,Normal,Normal,85.8,0,1,1,1,1,0,0,0,Common Cold
+36,Male,102.1,Normal,Normal,80.4,1,0,1,1,0,0,0,0,Viral Fever
+37,Female,98.6,Normal,Diabetic,74.5,0,0,0,1,0,0,0,0,Diabetes
+60,Female,104.7,Normal,Diabetic,59.5,1,0,1,1,1,1,0,1,Dengue
+27,Male,102.0,Elevated,Prediabetic,84.8,1,1,1,1,1,1,0,0,Flu
+59,Female,98.9,High,Normal,79.7,0,0,1,1,0,1,0,1,Migraine
+12,Female,103.4,Elevated,Normal,69.8,1,0,1,1,1,0,1,1,Dengue
+37,Male,103.4,Normal,Prediabetic,53.0,1,1,0,1,1,0,1,0,Flu
+40,Male,99.5,Very High,Prediabetic,86.9,0,0,1,1,1,0,0,0,Hypertension
+12,Male,102.7,Normal,Normal,67.9,1,1,1,1,1,0,0,0,Flu
+48,Male,102.6,Normal,Normal,72.0,1,1,0,1,0,1,0,0,Viral Fever
+47,Female,104.4,Normal,Normal,64.2,1,0,1,1,1,0,0,0,Dengue
+48,Female,100.4,Normal,Normal,90.9,1,1,0,1,0,0,0,0,Common Cold
+31,Female,104.6,Normal,Normal,51.8,1,0,1,1,0,1,1,0,Typhoid
+41,Male,102.4,Normal,Normal,86.0,1,1,1,1,1,0,0,0,Viral Fever
+38,Female,99.9,Normal,Prediabetic,53.1,0,1,1,1,0,0,0,0,Common Cold
+9,Male,100.5,Normal,Normal,44.3,0,0,1,1,0,0,0,0,Common Cold
+45,Female,98.6,High,Normal,68.3,0,1,1,0,0,0,0,1,Hypertension
+18,Male,99.9,Normal,Normal,65.6,0,1,1,1,0,0,0,0,Common Cold
+57,Female,104.7,Normal,Normal,87.3,1,1,0,1,1,0,0,1,Viral Fever
+21,Female,103.3,Elevated,Normal,91.3,1,0,0,1,1,0,0,1,Dengue
+69,Male,98.9,High,Normal,73.2,0,0,1,1,1,1,0,0,Migraine
+39,Male,105.1,High,Normal,74.6,1,0,1,1,1,0,0,1,Dengue
+65,Female,99.1,Normal,Normal,59.2,0,0,1,0,0,1,1,0,Gastritis
+43,Female,103.9,Normal,Normal,93.1,0,1,1,1,1,0,0,0,Flu
+17,Female,104.1,Elevated,Normal,57.0,1,0,0,1,1,1,0,1,Typhoid
+28,Female,99.9,Normal,Normal,75.7,1,1,0,1,0,0,0,0,Common Cold
+36,Female,104.2,Elevated,Normal,56.8,1,0,1,1,1,1,1,1,Dengue
+32,Female,101.7,High,Normal,66.3,1,1,1,1,1,1,0,0,Flu
+63,Female,104.7,Normal,Prediabetic,93.2,1,1,0,1,1,0,0,1,Dengue
+39,Male,98.8,Normal,Diabetic,57.4,0,0,0,0,1,1,1,0,Gastritis
+70,Female,103.5,Normal,Normal,63.2,1,1,1,1,1,0,0,0,Flu
+50,Female,100.2,Normal,Normal,80.2,0,0,0,1,0,1,1,0,Gastritis
+36,Female,104.3,Normal,Prediabetic,89.8,1,0,1,1,1,1,1,0,Dengue
+53,Male,99.6,Normal,Normal,76.8,1,1,0,1,0,0,0,0,Common Cold
+15,Male,102.7,Normal,Prediabetic,69.6,1,1,1,1,1,0,0,0,Viral Fever
+21,Male,100.5,Elevated,Normal,53.3,0,1,0,0,1,0,1,0,Common Cold
+10,Male,105.8,High,Normal,20.6,1,0,1,1,1,1,0,1,Typhoid
+40,Male,103.7,Elevated,Normal,98.7,1,1,1,1,1,0,0,0,Viral Fever
+35,Male,105.5,High,Normal,70.4,1,1,1,1,1,1,0,0,Dengue
+55,Male,102.0,Normal,Normal,78.2,1,0,1,1,1,0,0,0,Viral Fever
+16,Male,100.1,Elevated,Normal,51.7,1,1,1,0,0,0,0,0,Common Cold
+48,Male,105.4,High,Prediabetic,71.9,1,1,1,1,1,1,1,0,Dengue
+26,Male,98.6,Elevated,Diabetic,65.3,0,0,0,1,0,1,0,0,Diabetes
+44,Female,101.7,Elevated,Normal,69.4,1,1,1,1,1,1,0,0,Flu
+30,Female,98.9,High,Diabetic,64.1,0,0,0,0,0,0,1,1,Diabetes
+46,Male,99.2,Normal,Normal,75.5,1,0,1,0,1,1,0,0,Migraine
+47,Female,99.4,Normal,Diabetic,73.0,0,1,1,0,0,0,0,0,Common Cold
+41,Female,105.0,Normal,Normal,85.2,1,0,1,1,1,0,1,1,Dengue
+55,Female,99.4,Elevated,Normal,82.6,0,0,1,0,0,0,1,1,Migraine
+66,Female,98.8,High,Normal,72.1,0,0,1,1,0,0,0,1,Hypertension
+44,Female,99.7,Elevated,Normal,56.0,0,0,1,0,0,1,1,0,Gastritis
+17,Male,104.5,Normal,Normal,49.3,1,0,0,1,1,1,1,0,Viral Fever
+30,Female,100.3,Normal,Diabetic,65.2,0,1,1,1,0,0,0,1,Common Cold
+53,Male,104.6,Elevated,Normal,93.2,1,0,0,1,1,0,0,0,Viral Fever
+5,Female,99.7,Elevated,Normal,30.2,0,1,1,1,0,0,0,0,Common Cold
+50,Female,98.8,Elevated,Diabetic,61.4,0,0,1,0,0,0,0,0,Diabetes
+38,Female,100.0,Normal,Prediabetic,97.6,0,0,1,0,0,1,0,1,Migraine
+34,Male,99.6,Normal,Normal,81.6,0,1,1,1,0,1,0,1,Migraine
+25,Male,100.3,Normal,Normal,71.8,0,0,1,1,1,0,1,0,Gastritis
+75,Male,100.0,Normal,Normal,81.8,0,0,0,0,0,0,0,0,Gastritis
+44,Male,98.7,Normal,Diabetic,74.2,0,0,1,1,1,1,0,0,Migraine
+74,Female,103.9,Elevated,Normal,86.2,1,1,1,1,0,1,1,1,Typhoid
+64,Male,105.0,Normal,Normal,77.5,1,0,0,1,1,0,0,0,Viral Fever
+69,Female,99.5,Very High,Normal,55.1,0,0,0,0,0,0,0,0,Hypertension
+59,Male,102.4,Normal,Normal,57.3,1,0,1,1,1,0,0,0,Viral Fever
+40,Male,103.0,Elevated,Normal,83.9,1,1,0,1,1,0,0,0,Flu
+59,Male,104.4,Normal,Normal,56.8,1,1,1,1,0,0,0,0,Viral Fever
+58,Female,103.2,High,Normal,70.5,1,0,0,1,1,0,0,0,Viral Fever
+18,Female,103.1,Normal,Normal,76.6,1,0,1,1,1,1,0,0,Dengue
+40,Male,99.7,High,Diabetic,87.9,0,0,0,1,0,0,0,0,Diabetes
+50,Male,98.8,Elevated,Normal,95.0,0,0,0,1,0,0,1,0,Gastritis
+61,Female,99.4,High,Diabetic,60.2,0,0,1,1,0,0,0,1,Hypertension
+26,Female,102.9,Elevated,Normal,94.6,1,1,1,1,1,0,0,1,Flu
+42,Male,103.2,Elevated,Normal,94.1,1,0,1,1,1,1,0,1,Dengue
+44,Male,104.8,Normal,Normal,85.7,0,0,0,1,1,1,1,1,Dengue
+71,Female,99.6,High,Diabetic,48.7,0,0,0,1,0,0,1,0,Diabetes
+28,Female,99.6,Elevated,Diabetic,85.4,0,0,0,0,0,0,1,1,Diabetes
+65,Female,99.6,Normal,Normal,86.0,1,1,1,1,0,0,0,0,Common Cold
+42,Female,99.6,Normal,Normal,98.3,1,1,0,1,1,0,0,0,Common Cold
+25,Male,103.9,Elevated,Normal,78.3,1,0,0,1,0,0,1,1,Viral Fever
+42,Female,99.7,Normal,Prediabetic,57.6,0,1,0,0,0,0,0,0,Common Cold
+72,Female,99.0,Normal,Normal,52.2,0,0,0,0,0,1,1,0,Gastritis
+50,Female,98.7,High,Normal,80.7,0,0,1,0,0,0,0,0,Hypertension
+44,Female,104.3,Normal,Normal,68.5,1,0,0,1,1,0,0,1,Viral Fever
+34,Female,103.7,Elevated,Normal,88.5,1,0,1,1,1,1,0,1,Dengue
+66,Female,99.3,High,Normal,62.8,0,0,1,0,0,0,0,1,Hypertension
+52,Female,99.7,Normal,Normal,51.5,0,1,1,1,0,0,0,0,Common Cold
+52,Female,99.6,Normal,Normal,61.8,0,0,0,1,0,1,0,1,Gastritis
+28,Female,104.3,Elevated,Normal,96.9,1,0,1,1,1,1,0,1,Viral Fever
+28,Female,103.1,Normal,Normal,90.5,1,0,1,1,1,0,0,0,Flu
+64,Female,99.0,Normal,Normal,93.7,0,0,1,0,0,0,1,0,Gastritis
+23,Male,100.2,Elevated,Prediabetic,85.6,0,0,1,0,1,1,1,0,Gastritis
+35,Female,100.2,Normal,Normal,70.0,0,0,0,0,0,1,1,0,Gastritis
+33,Male,102.0,Elevated,Normal,86.6,1,1,0,1,1,0,0,1,Flu
+14,Male,99.3,Normal,Normal,74.9,1,1,1,1,1,0,0,0,Common Cold
+55,Female,99.4,High,Normal,56.8,0,0,1,1,0,0,0,0,Migraine
+28,Female,101.8,Normal,Normal,63.2,1,1,1,1,0,0,0,0,Flu
+80,Female,98.7,Elevated,Diabetic,69.5,0,0,0,1,0,0,0,0,Diabetes
+27,Female,99.1,Normal,Normal,81.9,1,0,1,0,0,0,1,1,Migraine
+44,Male,99.6,Elevated,Normal,65.3,0,0,1,1,0,0,0,1,Migraine
+66,Male,105.4,Elevated,Prediabetic,70.5,1,0,1,1,1,0,1,1,Dengue
+49,Male,103.9,Elevated,Normal,55.3,1,0,1,1,0,0,1,1,Typhoid
+37,Male,100.4,Elevated,Normal,78.1,1,0,1,0,1,0,0,0,Common Cold
+75,Female,99.4,Normal,Prediabetic,79.8,0,0,0,0,1,1,1,0,Gastritis
+69,Female,102.9,Normal,Normal,71.7,1,1,1,1,1,0,0,0,Flu
+52,Female,104.4,Normal,Normal,59.6,1,1,1,1,0,0,0,0,Viral Fever
+67,Male,103.8,Normal,Prediabetic,81.7,1,0,1,1,1,1,0,1,Typhoid
+65,Male,105.2,Elevated,Prediabetic,67.8,1,0,1,1,1,0,1,0,Typhoid
+34,Male,104.6,Normal,Normal,92.3,1,0,1,0,0,0,0,0,Viral Fever
+17,Male,98.8,Normal,Prediabetic,54.2,0,0,1,1,0,1,1,0,Migraine
+29,Male,103.8,Elevated,Normal,70.8,1,0,1,0,1,1,1,0,Dengue
+21,Female,102.5,Normal,Normal,65.8,1,1,1,1,0,0,0,0,Viral Fever
+38,Female,99.7,Normal,Normal,60.9,0,1,0,0,0,0,0,0,Common Cold
+63,Female,99.4,High,Prediabetic,69.2,0,0,1,1,0,1,0,0,Hypertension
+44,Female,99.3,Elevated,Normal,75.3,0,0,1,0,1,1,1,0,Migraine
+51,Male,99.1,High,Diabetic,77.5,0,0,1,1,0,0,0,0,Diabetes
+75,Male,99.5,High,Normal,69.0,1,0,1,1,0,0,0,0,Hypertension
+73,Male,102.0,Elevated,Normal,88.8,1,1,1,1,1,0,0,0,Flu
+63,Male,104.2,Elevated,Normal,70.6,1,0,1,1,1,0,0,1,Viral Fever
+31,Male,104.6,Elevated,Normal,88.3,1,0,1,1,1,0,0,0,Dengue
+10,Male,103.9,Elevated,Normal,49.0,1,1,0,0,1,0,0,0,Viral Fever
+66,Male,98.7,Elevated,Normal,72.3,0,1,1,1,0,0,1,1,Migraine
+58,Male,99.6,Normal,Diabetic,67.6,0,0,0,1,0,0,0,1,Diabetes
+15,Female,103.6,Normal,Prediabetic,61.1,1,1,1,1,1,0,0,0,Flu
+69,Male,98.6,High,Normal,63.3,0,1,0,0,1,1,0,1,Hypertension
+60,Male,105.2,Elevated,Diabetic,56.9,1,0,1,1,1,1,1,0,Typhoid
+56,Female,103.9,Normal,Normal,71.5,1,0,1,1,1,1,0,1,Dengue
+42,Female,102.8,Normal,Normal,75.3,1,0,0,1,1,0,0,0,Viral Fever
+22,Female,99.0,Normal,Normal,86.1,0,0,0,1,0,0,1,1,Gastritis
+59,Female,103.9,High,Diabetic,53.5,1,0,0,1,1,0,1,1,Typhoid
+36,Female,102.9,Normal,Prediabetic,52.4,1,1,0,1,1,0,0,1,Viral Fever
+35,Male,99.1,High,Normal,65.3,0,0,1,0,0,0,1,1,Hypertension
+17,Male,102.5,Elevated,Prediabetic,45.3,1,1,1,1,1,0,0,0,Flu
+53,Male,105.4,Normal,Normal,66.7,1,1,1,0,1,0,1,1,Dengue
+28,Male,98.8,High,Normal,92.6,0,0,0,0,1,1,1,0,Gastritis
+56,Male,99.4,High,Normal,66.9,0,0,0,1,1,0,0,0,Hypertension
+13,Male,99.7,Normal,Normal,61.6,1,1,0,1,0,0,0,0,Common Cold
+43,Male,99.2,High,Diabetic,92.8,0,0,0,0,0,0,0,0,Hypertension
+52,Male,103.6,High,Normal,77.8,1,0,0,1,1,1,0,0,Dengue
+60,Female,98.9,High,Normal,88.9,0,0,0,0,0,0,0,0,Hypertension
+59,Male,104.8,Elevated,Normal,80.0,1,0,1,1,1,0,0,1,Dengue
+42,Female,103.1,Normal,Normal,74.3,1,0,0,1,1,0,0,0,Viral Fever
+45,Female,100.0,Normal,Normal,73.7,0,0,0,1,1,1,1,0,Gastritis
+34,Male,99.2,High,Prediabetic,60.6,0,0,1,1,0,1,0,0,Gastritis
+28,Male,104.4,Elevated,Normal,69.7,1,0,1,1,0,0,0,0,Dengue
+79,Female,103.8,High,Prediabetic,49.6,1,1,1,0,1,0,0,0,Flu
+65,Female,99.3,Normal,Normal,72.8,1,1,1,0,0,0,0,0,Common Cold
+43,Female,102.3,Normal,Normal,56.1,1,0,0,1,1,0,1,0,Viral Fever
+55,Male,100.2,Normal,Normal,90.6,0,1,1,0,0,0,0,0,Common Cold
+77,Male,98.7,High,Diabetic,56.0,0,0,0,1,0,0,0,0,Diabetes
+28,Male,105.9,High,Normal,64.8,1,0,0,1,1,0,1,0,Typhoid
+15,Male,103.2,Elevated,Prediabetic,56.1,1,0,1,1,0,0,0,0,Viral Fever
+75,Female,99.3,Normal,Diabetic,82.5,1,0,0,1,0,1,0,1,Diabetes
+30,Female,99.9,Normal,Normal,59.9,0,0,1,1,0,1,0,1,Migraine
+41,Male,104.2,Normal,Normal,86.5,1,0,1,1,1,1,1,1,Dengue
+34,Male,104.9,Normal,Normal,70.8,1,0,1,1,1,0,1,0,Viral Fever
+34,Male,101.5,Normal,Diabetic,60.6,0,1,1,1,1,1,0,0,Flu
+22,Male,101.1,Normal,Normal,87.6,1,1,0,1,1,1,0,1,Flu
+31,Female,99.2,Normal,Normal,82.8,0,1,1,1,1,0,0,0,Common Cold
+45,Male,98.7,Normal,Diabetic,64.2,0,0,0,0,0,0,0,1,Diabetes
+36,Female,102.7,Normal,Normal,78.0,0,1,1,1,0,0,0,0,Flu
+17,Male,105.1,High,Normal,53.5,1,0,1,0,1,1,1,1,Dengue
+60,Male,104.2,Elevated,Diabetic,51.5,1,0,0,1,1,0,0,1,Viral Fever
+74,Male,103.4,Normal,Diabetic,74.1,1,0,1,1,1,0,0,0,Flu
+62,Male,99.3,High,Diabetic,91.2,0,0,1,0,0,0,0,1,Hypertension
+78,Female,99.5,High,Diabetic,78.2,0,0,1,1,0,0,1,1,Diabetes
+44,Male,102.7,Elevated,Normal,87.2,1,1,1,1,0,0,0,0,Flu
+84,Male,99.4,High,Normal,73.4,0,0,0,0,0,1,0,1,Hypertension
+27,Female,104.6,Normal,Normal,61.5,1,1,0,1,1,0,1,0,Dengue
+30,Male,98.9,Normal,Normal,92.6,0,0,1,1,1,0,0,1,Migraine
+15,Male,99.2,Normal,Normal,51.4,1,1,1,1,1,0,0,0,Common Cold
+24,Male,99.1,High,Normal,85.1,0,1,1,1,1,0,0,0,Common Cold
+21,Female,99.6,High,Normal,74.4,0,0,1,1,0,0,1,1,Migraine
+12,Female,102.3,Normal,Normal,52.4,1,0,1,1,0,0,0,0,Viral Fever
+55,Female,99.1,Normal,Diabetic,95.9,0,0,0,1,0,0,0,1,Diabetes
+51,Male,98.7,Normal,Normal,55.4,0,1,1,1,1,0,0,0,Common Cold
+28,Male,98.9,Normal,Normal,51.9,1,1,0,0,0,0,1,0,Common Cold
+53,Male,105.1,Normal,Normal,74.5,1,0,0,1,1,1,1,1,Dengue
+73,Male,104.0,Normal,Normal,71.8,1,0,1,1,1,1,0,0,Typhoid
+71,Female,99.2,High,Diabetic,65.5,0,0,0,1,0,0,0,1,Hypertension
+11,Male,104.2,Elevated,Normal,27.3,1,1,1,0,1,0,0,1,Dengue
+53,Female,99.0,Normal,Normal,93.2,0,0,1,1,0,1,0,0,Gastritis
+28,Female,98.9,High,Normal,83.4,0,0,1,1,1,1,1,0,Gastritis
+54,Male,99.2,Elevated,Prediabetic,56.6,0,1,1,0,0,0,0,0,Common Cold
+65,Female,103.6,Normal,Diabetic,50.1,1,0,1,0,1,0,0,0,Dengue
+60,Female,98.6,Elevated,Diabetic,94.8,0,0,0,1,0,0,0,0,Diabetes
+65,Male,99.1,High,Diabetic,54.6,0,0,0,0,0,1,0,0,Diabetes
+18,Male,102.0,High,Diabetic,80.5,1,1,1,1,1,0,0,0,Flu
+64,Male,104.0,Elevated,Prediabetic,65.3,1,1,0,1,1,0,0,0,Dengue
+70,Male,99.0,Normal,Normal,64.0,0,1,1,1,1,0,0,0,Common Cold
+59,Male,98.9,Normal,Normal,66.3,0,1,0,1,1,0,0,0,Common Cold
+41,Male,105.1,Normal,Diabetic,73.3,1,0,1,1,1,0,0,1,Dengue
+13,Male,102.6,Normal,Normal,49.9,1,0,1,0,1,1,0,0,Viral Fever
+52,Female,103.9,Elevated,Normal,80.4,1,0,1,0,1,0,1,1,Typhoid
+68,Female,105.3,Normal,Normal,88.4,1,0,0,1,1,1,0,0,Dengue
+60,Male,98.9,Elevated,Normal,70.0,0,0,0,0,1,1,1,0,Gastritis
+30,Female,104.1,Normal,Normal,75.0,1,0,0,1,1,1,0,1,Dengue
+34,Male,103.4,Normal,Prediabetic,88.1,1,1,1,1,1,0,0,0,Flu
+48,Female,103.6,Normal,Normal,59.1,1,1,1,1,1,0,0,0,Flu
+51,Male,104.6,Elevated,Prediabetic,76.2,1,1,1,1,1,0,0,0,Viral Fever
+54,Male,103.9,Elevated,Prediabetic,92.5,1,0,1,0,1,0,0,1,Typhoid
+75,Female,98.6,Very High,Prediabetic,62.5,0,0,1,1,0,0,0,0,Hypertension
+56,Female,102.2,Normal,Normal,84.2,1,0,0,1,1,0,0,0,Viral Fever
+43,Female,99.9,Elevated,Normal,74.1,0,0,0,0,0,0,1,0,Gastritis
+41,Male,99.5,Elevated,Diabetic,69.7,0,0,0,0,0,0,0,0,Diabetes
+80,Male,103.0,Normal,Normal,81.4,1,1,1,1,0,1,0,0,Flu
+31,Female,99.5,Normal,Prediabetic,74.2,0,0,0,1,0,0,1,0,Diabetes
+35,Male,103.7,Normal,Normal,84.8,1,1,1,1,0,0,0,0,Flu
+22,Male,99.2,Normal,Normal,84.9,0,1,1,1,1,1,1,1,Migraine
+65,Female,99.3,High,Prediabetic,86.8,0,0,0,0,1,0,0,1,Hypertension
+30,Male,99.1,Normal,Normal,51.8,0,1,1,1,1,0,0,0,Common Cold
+64,Female,98.8,Normal,Diabetic,86.3,0,0,1,0,0,0,0,0,Diabetes
+8,Male,98.7,Elevated,Normal,40.5,0,0,1,0,0,0,0,0,Common Cold
+41,Male,98.6,High,Prediabetic,70.8,0,1,1,1,1,0,0,0,Hypertension
+60,Male,105.0,Elevated,Prediabetic,73.5,1,0,1,1,1,1,1,0,Typhoid
+42,Male,99.3,High,Prediabetic,65.7,0,0,0,0,0,0,0,0,Hypertension
+65,Male,100.4,Normal,Normal,46.1,1,1,1,0,1,0,0,0,Common Cold
+42,Female,98.7,Normal,Normal,60.2,0,1,1,0,0,0,1,1,Gastritis
+47,Female,99.0,High,Diabetic,82.0,0,0,1,0,0,0,1,0,Diabetes
+54,Male,99.1,High,Diabetic,95.8,0,0,0,1,0,0,0,0,Diabetes
+48,Female,105.3,Normal,Normal,89.3,1,0,1,1,1,0,1,1,Typhoid
+37,Female,99.6,Normal,Normal,58.3,0,0,0,1,0,0,1,0,Gastritis
+61,Female,98.8,Elevated,Diabetic,89.5,0,0,0,1,0,1,0,1,Diabetes
+60,Male,99.1,High,Normal,96.7,0,0,1,0,0,0,0,1,Hypertension
+24,Female,102.8,Normal,Prediabetic,68.8,1,1,1,1,0,0,0,1,Flu
+41,Male,98.6,Very High,Normal,94.2,0,0,1,0,0,0,0,1,Hypertension
+32,Male,98.9,Normal,Normal,64.9,1,1,1,0,1,0,0,0,Common Cold
+32,Female,104.4,Elevated,Normal,69.8,1,0,1,1,1,1,1,0,Typhoid
+70,Female,103.0,Normal,Diabetic,83.9,1,1,1,1,0,1,0,0,Flu
+49,Male,100.0,Elevated,Normal,56.9,0,1,1,0,0,0,0,0,Common Cold
+28,Female,100.1,Elevated,Normal,97.0,0,0,0,0,1,0,1,0,Gastritis
+69,Male,98.7,Normal,Normal,76.7,0,0,0,1,0,1,1,0,Gastritis
+9,Male,99.0,High,Normal,27.7,0,1,1,1,0,0,0,0,Common Cold
+67,Male,99.6,High,Diabetic,70.4,0,0,0,1,0,0,1,1,Diabetes
+78,Male,99.3,High,Normal,86.2,0,0,1,1,0,0,0,1,Hypertension
+35,Female,103.1,Normal,Normal,56.4,1,0,1,1,1,0,0,1,Dengue
+11,Male,101.6,Normal,Normal,40.2,1,1,1,1,1,1,1,0,Flu
+74,Male,105.7,Normal,Diabetic,76.8,1,0,1,1,1,0,0,0,Typhoid
+49,Female,99.3,Elevated,Prediabetic,86.8,0,0,1,1,0,1,1,1,Gastritis
+12,Male,103.8,Normal,Normal,65.9,1,1,1,0,1,0,0,0,Flu
+43,Female,100.1,Normal,Normal,93.7,0,1,1,0,0,1,1,1,Gastritis
+60,Male,103.6,Elevated,Normal,60.6,1,0,1,1,1,0,1,0,Typhoid
+66,Female,103.5,Normal,Normal,70.2,1,1,1,1,1,0,0,0,Flu
+52,Male,104.6,Normal,Normal,79.7,1,1,0,1,1,0,0,1,Dengue
+43,Male,101.0,Normal,Normal,64.0,1,1,1,1,1,0,0,0,Flu
+25,Female,105.5,High,Normal,98.9,1,0,1,1,1,0,0,0,Typhoid
+63,Female,99.8,Normal,Normal,51.7,0,0,0,0,1,0,1,0,Gastritis
+57,Female,100.2,Elevated,Diabetic,64.2,1,0,1,1,0,1,1,0,Gastritis
+14,Male,104.6,Normal,Normal,53.0,1,0,0,1,0,0,1,0,Dengue
+19,Male,101.6,Normal,Normal,66.0,1,1,1,1,0,0,1,0,Flu
+34,Male,99.1,Normal,Normal,76.3,0,0,1,1,0,0,0,1,Migraine
+51,Male,99.3,Normal,Diabetic,76.0,0,0,1,1,0,1,1,0,Migraine
+67,Female,99.2,High,Normal,81.0,0,0,1,0,0,0,1,1,Hypertension
+44,Male,102.7,Normal,Normal,86.6,1,1,1,1,1,0,0,0,Viral Fever
+58,Male,105.2,Normal,Prediabetic,67.7,1,0,0,1,1,1,0,1,Dengue
+63,Male,102.7,Normal,Normal,97.3,1,1,1,1,1,0,0,0,Flu
+60,Female,99.0,High,Normal,72.0,0,0,1,0,1,0,0,0,Hypertension
+42,Female,99.0,High,Normal,75.0,0,0,0,0,0,0,0,0,Migraine
+37,Female,99.1,Normal,Normal,51.4,0,0,1,1,0,1,1,1,Migraine
+48,Female,103.1,Normal,Diabetic,78.5,1,1,1,1,1,0,0,0,Flu
+39,Female,98.7,Normal,Prediabetic,97.4,0,0,0,1,0,1,1,0,Gastritis
+62,Male,99.0,High,Diabetic,99.9,0,0,0,1,0,0,0,0,Hypertension
+63,Male,99.3,Normal,Normal,87.6,0,0,1,1,0,0,0,1,Migraine
+50,Male,99.1,Elevated,Diabetic,69.1,0,0,0,1,0,0,0,0,Diabetes
+11,Female,103.9,Normal,Normal,20.1,1,0,1,1,1,0,1,1,Viral Fever
+12,Female,105.4,Normal,Prediabetic,68.2,1,0,1,1,1,1,0,0,Typhoid
+20,Male,103.4,Normal,Normal,97.9,1,0,1,1,1,1,0,0,Dengue
+24,Male,102.9,High,Normal,50.2,1,1,1,1,0,0,0,1,Viral Fever
+38,Male,102.0,Normal,Diabetic,78.4,1,0,1,0,1,0,1,1,Viral Fever
+26,Female,100.4,High,Normal,93.2,0,1,1,1,1,0,0,0,Common Cold
+83,Male,99.2,High,Normal,74.9,0,0,0,1,0,0,0,0,Hypertension
+13,Male,99.0,Normal,Normal,60.8,0,1,0,1,0,0,0,0,Common Cold
+16,Female,100.0,Normal,Normal,50.5,0,1,1,1,1,0,0,0,Common Cold
+46,Female,99.6,Elevated,Diabetic,85.9,0,0,0,1,0,1,0,0,Diabetes
+65,Male,100.2,Normal,Normal,70.5,0,1,1,1,1,1,1,1,Gastritis
+21,Male,104.6,Elevated,Normal,90.1,1,0,1,1,0,1,0,1,Typhoid
+60,Male,99.6,Normal,Normal,82.9,0,0,1,0,0,1,1,1,Migraine
+51,Male,103.0,Normal,Normal,50.6,1,0,1,1,1,1,0,0,Flu
+37,Male,100.3,Normal,Prediabetic,78.6,0,1,1,1,0,0,0,0,Common Cold
+64,Male,102.0,Elevated,Normal,66.7,1,1,1,1,1,0,0,1,Viral Fever
+15,Male,104.8,Normal,Normal,68.6,1,0,1,1,1,0,1,1,Typhoid
+17,Male,104.8,Normal,Normal,55.6,1,0,1,1,1,0,1,0,Dengue
+39,Male,104.5,Elevated,Normal,74.9,1,0,1,1,1,0,0,1,Dengue
+47,Female,99.2,Normal,Diabetic,72.4,0,0,0,0,0,0,0,0,Diabetes
+38,Female,104.3,Normal,Normal,98.6,1,0,1,1,1,0,1,1,Dengue
+72,Female,99.5,Normal,Normal,64.1,0,0,0,1,1,0,1,1,Gastritis
+41,Female,104.7,Normal,Normal,76.0,1,0,0,1,1,1,0,1,Viral Fever
+57,Male,98.7,High,Diabetic,80.1,0,0,0,1,0,0,0,0,Diabetes
+27,Female,99.4,Normal,Diabetic,54.3,0,0,0,0,0,0,0,0,Diabetes
+36,Female,99.4,High,Diabetic,91.1,0,0,1,0,0,0,0,1,Hypertension
+49,Female,104.2,Elevated,Normal,81.8,1,0,0,1,0,1,1,0,Typhoid
+42,Male,99.6,Normal,Normal,57.9,0,0,1,0,0,0,1,1,Migraine
+43,Male,99.0,High,Normal,76.6,0,0,1,1,0,0,0,1,Hypertension
+35,Male,99.5,Normal,Normal,93.8,0,0,1,1,1,1,1,0,Gastritis
+55,Male,99.1,Normal,Normal,95.3,1,0,0,1,1,0,1,0,Gastritis
+61,Male,99.1,Normal,Prediabetic,90.4,0,0,0,1,1,1,0,0,Gastritis
+22,Male,99.4,Normal,Normal,82.2,0,0,1,1,0,0,1,0,Migraine
+82,Female,98.8,High,Prediabetic,50.2,0,0,1,1,0,0,1,0,Hypertension
+30,Female,98.9,Normal,Normal,94.9,0,0,0,0,0,1,1,1,Migraine
+40,Male,99.5,High,Diabetic,58.3,0,0,0,1,0,0,0,0,Diabetes
+61,Female,104.9,Normal,Normal,53.9,1,0,0,0,1,1,0,0,Viral Fever
+17,Male,100.4,High,Prediabetic,63.8,0,1,1,1,0,0,0,0,Common Cold
+42,Female,99.5,Normal,Normal,51.1,0,0,0,0,0,1,1,1,Gastritis
+62,Female,103.5,Normal,Normal,97.7,1,0,1,1,1,1,0,0,Viral Fever
+48,Male,99.7,Normal,Normal,59.1,0,0,1,1,1,1,1,0,Gastritis
+66,Female,100.2,Elevated,Normal,87.3,1,0,0,1,1,0,1,0,Gastritis
+28,Male,101.8,Normal,Prediabetic,94.9,1,1,1,0,1,0,0,0,Flu
+71,Female,101.0,Elevated,Normal,58.0,1,1,1,1,1,0,0,0,Flu
+37,Male,98.7,Normal,Diabetic,50.7,0,0,0,1,0,0,0,1,Diabetes
+62,Female,99.9,Normal,Normal,70.1,0,0,1,0,1,1,0,0,Gastritis
+26,Female,104.0,High,Normal,85.0,1,0,1,1,0,1,1,0,Typhoid
+53,Male,103.3,Normal,Normal,95.5,1,0,1,1,1,0,1,1,Dengue
+15,Female,102.8,Normal,Prediabetic,45.0,0,1,1,1,0,0,0,0,Flu
+28,Male,99.1,Elevated,Diabetic,88.7,1,0,0,0,1,0,0,0,Diabetes
+65,Male,99.4,High,Prediabetic,64.2,0,0,0,1,0,0,0,1,Hypertension
+20,Female,99.4,Elevated,Normal,79.8,0,0,0,0,1,1,1,0,Gastritis
+11,Male,99.9,Normal,Diabetic,48.7,0,1,0,1,0,0,0,1,Common Cold
+67,Female,99.0,High,Diabetic,49.9,0,0,1,1,0,0,0,0,Hypertension
+49,Male,103.8,Normal,Prediabetic,85.4,1,0,0,1,1,0,0,1,Viral Fever
+62,Male,98.8,Normal,Normal,63.1,0,0,0,0,0,1,1,0,Gastritis
+59,Male,98.8,High,Normal,62.4,0,0,1,0,0,1,0,0,Hypertension
+31,Female,99.2,Normal,Normal,73.2,0,0,1,1,1,1,0,1,Migraine
+49,Female,102.5,High,Normal,66.4,1,0,1,1,1,0,1,0,Viral Fever
+20,Female,103.4,Normal,Prediabetic,82.0,1,1,1,1,1,0,0,0,Flu
+55,Male,99.6,Elevated,Normal,56.0,0,0,0,0,0,1,1,0,Gastritis
+49,Male,102.4,High,Normal,78.3,1,1,1,1,1,0,1,0,Viral Fever
+27,Female,98.7,High,Diabetic,58.5,0,0,0,1,0,0,0,0,Diabetes
+32,Male,102.5,Normal,Normal,94.7,1,0,1,1,1,0,0,0,Viral Fever
+53,Male,99.2,Normal,Normal,85.7,1,1,0,1,1,0,0,0,Common Cold
+37,Female,98.8,Normal,Diabetic,65.7,0,0,1,1,0,0,0,0,Diabetes
+70,Female,98.8,Normal,Normal,70.7,1,1,1,1,0,0,0,0,Common Cold
+74,Male,103.6,Normal,Normal,68.6,1,1,0,1,1,1,0,0,Typhoid
+51,Male,103.3,Normal,Normal,86.8,1,0,1,1,1,1,0,1,Dengue
+30,Female,100.3,Elevated,Normal,51.2,0,0,0,0,0,0,1,1,Gastritis
+40,Male,98.9,High,Normal,85.4,1,0,1,1,0,0,0,0,Hypertension
+52,Male,103.9,Normal,Normal,74.5,1,0,1,1,1,1,1,1,Dengue
+41,Female,102.2,Normal,Normal,54.2,1,0,1,1,1,0,0,1,Viral Fever
+35,Female,100.5,Elevated,Normal,81.0,0,1,0,0,0,1,1,0,Gastritis
+23,Male,103.8,Normal,Normal,56.7,1,1,1,1,1,0,0,0,Flu
+29,Male,99.7,Normal,Diabetic,82.2,0,0,0,0,0,0,1,0,Diabetes
+77,Female,103.0,Normal,Normal,49.0,1,1,0,1,1,0,1,0,Flu
+76,Male,99.1,High,Normal,65.3,0,0,1,0,0,0,0,1,Hypertension
+70,Male,103.4,Normal,Normal,80.3,1,0,1,1,1,1,1,1,Dengue
+57,Female,102.6,Elevated,Diabetic,78.7,1,0,1,1,0,0,1,0,Viral Fever
+35,Male,99.3,Very High,Normal,96.4,0,0,1,0,0,0,0,0,Hypertension
+34,Female,104.3,Normal,Normal,60.8,1,0,1,1,1,0,1,0,Typhoid
+62,Female,99.1,High,Diabetic,89.1,0,0,0,1,0,0,0,1,Diabetes
+53,Female,99.2,High,Normal,61.3,0,0,1,0,0,0,0,0,Hypertension
+60,Female,103.8,Normal,Normal,62.6,1,1,1,0,1,0,0,0,Dengue
+55,Male,106.0,High,Diabetic,75.2,1,0,0,1,1,1,1,1,Typhoid
+63,Male,104.8,Normal,Normal,51.7,1,0,0,1,0,0,0,1,Viral Fever
+53,Female,99.5,High,Normal,60.3,0,0,0,0,0,0,0,0,Hypertension
+33,Female,104.4,Normal,Normal,75.7,1,1,1,1,0,0,0,1,Viral Fever
+46,Male,99.6,Normal,Prediabetic,56.7,0,1,0,1,1,0,0,0,Common Cold
+62,Female,104.0,Normal,Normal,56.1,1,0,1,1,1,0,0,0,Typhoid
+5,Male,101.5,Normal,Normal,21.6,1,1,1,1,1,0,0,1,Flu
+50,Female,104.1,Normal,Normal,73.3,1,0,1,1,1,0,0,0,Typhoid
+55,Female,100.0,Normal,Normal,59.6,1,1,0,1,1,0,0,0,Common Cold
+44,Male,98.6,Normal,Normal,93.4,0,0,1,0,1,0,1,1,Migraine
+19,Male,99.6,Elevated,Normal,86.2,0,0,1,0,1,0,0,0,Migraine
+47,Female,103.1,High,Normal,93.0,1,0,1,1,1,0,0,0,Flu
+76,Female,99.6,Elevated,Diabetic,51.3,0,0,0,1,0,1,1,0,Diabetes
+37,Female,98.8,High,Normal,90.3,0,0,0,1,1,0,1,1,Gastritis
+55,Male,99.5,Normal,Diabetic,80.0,0,0,0,1,0,0,0,0,Diabetes
+14,Male,99.8,High,Normal,69.7,0,1,1,1,0,0,0,0,Common Cold
+41,Male,100.0,Normal,Normal,92.9,0,1,0,1,1,0,0,0,Common Cold
+42,Female,101.3,Normal,Normal,99.6,1,1,1,1,1,0,0,1,Flu
+34,Female,99.0,Normal,Diabetic,78.9,0,0,0,1,0,0,0,0,Diabetes
+37,Female,100.1,Normal,Normal,88.6,0,0,1,1,1,1,1,1,Gastritis
+70,Male,99.5,Elevated,Diabetic,65.0,0,0,1,1,0,0,0,1,Diabetes
+73,Female,99.1,High,Diabetic,85.1,0,0,0,0,0,0,0,0,Diabetes
+37,Female,99.3,High,Diabetic,52.0,0,0,0,1,0,0,0,0,Diabetes
+18,Male,99.7,Normal,Normal,86.2,0,1,1,1,0,0,0,0,Common Cold
+65,Female,99.4,Normal,Diabetic,83.2,0,0,1,1,0,0,0,0,Diabetes
+28,Male,103.9,Normal,Diabetic,52.0,1,0,1,1,1,0,0,0,Dengue
+66,Male,103.7,Elevated,Normal,79.3,1,0,1,1,1,0,0,0,Dengue
+70,Male,99.2,Normal,Normal,62.0,1,0,1,1,1,1,1,0,Migraine
+41,Male,104.5,Normal,Normal,60.8,1,0,1,1,1,1,0,1,Dengue
+76,Male,98.6,High,Normal,58.0,0,0,1,1,1,0,0,0,Hypertension
+67,Male,104.5,Normal,Normal,66.7,1,0,1,1,0,0,0,0,Viral Fever
+29,Male,99.4,Elevated,Diabetic,94.5,0,0,0,1,1,0,0,0,Diabetes
+30,Female,98.9,Normal,Diabetic,57.3,1,0,0,1,1,1,1,0,Gastritis
+40,Male,98.9,Elevated,Normal,69.3,0,0,1,0,0,0,0,1,Migraine
+19,Female,104.0,Elevated,Prediabetic,80.1,1,0,1,1,1,0,0,1,Dengue
+52,Female,103.4,Elevated,Prediabetic,91.0,1,0,1,1,1,1,1,0,Dengue
+13,Male,101.9,Normal,Normal,65.0,1,1,1,1,1,0,0,0,Flu
+24,Male,104.8,Elevated,Normal,82.3,1,0,1,1,1,1,1,0,Typhoid
+40,Male,104.3,Normal,Normal,86.1,1,0,1,1,1,1,0,1,Viral Fever
+63,Male,105.6,Normal,Normal,84.9,1,0,1,1,1,1,0,0,Typhoid
+20,Female,103.8,Normal,Normal,97.2,1,1,1,1,1,0,0,1,Flu
+40,Male,99.8,Normal,Normal,79.7,0,1,1,1,0,0,0,0,Common Cold
+29,Female,103.8,Normal,Normal,92.6,1,0,0,0,1,0,0,0,Flu
+76,Female,99.2,Normal,Diabetic,82.4,0,0,0,0,0,0,0,0,Diabetes
+41,Female,99.1,High,Diabetic,83.2,0,1,0,1,0,0,0,0,Diabetes
+33,Male,105.7,Elevated,Diabetic,77.6,1,0,1,1,1,1,0,0,Typhoid
+17,Male,105.2,Normal,Normal,73.6,1,0,1,1,1,1,1,1,Typhoid
+80,Male,99.3,High,Prediabetic,52.4,0,0,1,1,0,0,0,0,Hypertension
+38,Male,99.3,Elevated,Diabetic,93.0,0,0,0,1,0,1,1,1,Diabetes
+29,Female,98.9,Normal,Normal,61.5,0,1,1,0,0,0,0,0,Common Cold
+60,Male,98.8,High,Prediabetic,86.3,0,0,1,0,0,0,0,0,Hypertension
+39,Female,99.2,Elevated,Diabetic,52.7,0,0,0,1,0,0,1,1,Diabetes
+54,Female,98.9,Elevated,Normal,55.9,1,0,0,1,1,1,1,1,Gastritis
+63,Male,98.9,Normal,Normal,54.6,0,1,1,1,0,0,0,0,Common Cold
+54,Male,99.4,High,Prediabetic,96.0,0,0,1,1,0,0,0,0,Hypertension
+53,Female,98.6,High,Prediabetic,54.2,0,0,1,0,0,1,0,1,Hypertension
+56,Female,103.6,Elevated,Normal,68.6,1,0,0,1,1,0,1,0,Dengue
+31,Female,99.0,Elevated,Diabetic,77.0,0,0,0,1,0,0,1,1,Diabetes
+38,Female,99.6,Normal,Normal,69.9,1,0,1,0,0,1,1,0,Gastritis
+39,Male,105.0,Normal,Prediabetic,79.6,1,0,1,1,1,0,0,0,Dengue
+10,Female,99.9,Normal,Normal,44.4,1,1,1,1,0,0,0,0,Common Cold
+67,Male,105.0,Normal,Normal,89.6,1,0,0,1,0,0,1,1,Dengue
+23,Male,104.9,Elevated,Normal,98.3,1,0,1,1,1,1,0,1,Dengue
+47,Male,104.1,Normal,Normal,67.0,1,0,1,1,1,0,1,0,Viral Fever
+18,Female,99.3,Normal,Normal,94.4,0,1,0,1,0,0,0,0,Common Cold
+23,Female,102.4,Normal,Normal,94.1,1,1,1,1,1,0,0,0,Flu
+75,Female,98.8,High,Normal,62.2,0,0,0,0,0,0,0,1,Hypertension
+64,Male,99.4,Elevated,Diabetic,94.5,0,0,1,1,0,0,0,0,Diabetes
+11,Female,103.4,Normal,Normal,47.5,1,1,0,1,0,0,0,0,Flu
+45,Male,99.4,High,Prediabetic,61.4,0,0,1,1,0,0,0,0,Hypertension
+48,Male,104.8,Elevated,Normal,61.1,1,0,1,1,1,0,1,1,Dengue
+71,Female,99.7,Elevated,Diabetic,48.3,0,0,1,1,1,0,1,1,Diabetes
+36,Female,98.6,Normal,Diabetic,62.6,0,0,0,1,0,1,0,0,Gastritis
+30,Female,99.8,Elevated,Diabetic,66.3,0,0,0,1,1,1,0,0,Diabetes
+62,Female,100.0,Normal,Prediabetic,65.4,0,0,0,0,0,1,1,0,Gastritis
+67,Female,99.1,Normal,Normal,72.2,1,1,1,1,1,0,0,0,Common Cold
+57,Female,99.4,Normal,Normal,96.4,0,0,1,0,1,0,1,1,Migraine
+9,Female,98.7,Normal,Normal,39.7,1,1,1,0,0,0,0,1,Common Cold
+62,Female,98.9,Normal,Normal,84.2,0,0,1,0,0,0,0,1,Migraine
+55,Female,101.0,High,Normal,65.3,1,1,1,1,1,0,0,0,Flu
+31,Female,100.3,High,Normal,95.3,0,0,0,1,1,0,1,0,Gastritis
+49,Female,100.4,Normal,Normal,94.1,1,1,1,1,0,0,0,0,Common Cold
+69,Male,103.6,Normal,Normal,81.4,1,1,1,1,0,0,0,1,Viral Fever
+40,Female,103.7,High,Normal,60.8,1,1,1,1,0,0,0,0,Flu
+67,Female,105.8,Normal,Normal,90.0,1,0,1,1,1,0,1,0,Typhoid
+38,Female,102.3,Normal,Normal,74.5,1,0,1,1,0,0,1,0,Viral Fever
+62,Female,104.5,High,Prediabetic,77.1,1,0,0,1,1,0,0,1,Typhoid
+34,Female,103.4,Elevated,Normal,99.0,1,1,1,1,1,0,0,0,Dengue
+36,Male,104.4,Elevated,Normal,99.4,1,0,0,1,1,1,1,0,Typhoid
+23,Female,103.0,Normal,Normal,94.4,0,1,1,1,1,0,0,0,Flu
+27,Female,101.9,Normal,Prediabetic,61.1,1,1,1,1,1,0,1,0,Flu
+35,Female,99.0,Normal,Normal,73.0,0,0,1,1,0,1,0,0,Migraine
+64,Female,103.9,Normal,Normal,60.6,1,0,0,0,1,0,0,0,Viral Fever
+69,Female,99.7,Elevated,Diabetic,53.7,0,0,1,1,0,0,0,0,Diabetes
+23,Female,105.2,High,Prediabetic,92.2,1,0,1,1,1,0,1,1,Dengue
+29,Male,100.5,Normal,Normal,91.0,0,0,0,0,0,0,1,0,Gastritis
+51,Male,99.1,Normal,Normal,65.2,0,0,1,1,0,0,0,1,Migraine
+40,Male,104.4,High,Normal,88.8,1,1,1,1,0,1,0,1,Viral Fever
+30,Female,103.5,Normal,Normal,73.9,1,1,1,0,1,0,0,0,Flu
+17,Male,104.6,Elevated,Normal,73.9,1,0,1,1,1,1,0,1,Dengue
+65,Female,99.0,High,Normal,46.5,0,0,1,0,0,0,0,1,Hypertension
+37,Male,104.2,Elevated,Normal,98.1,1,0,1,1,1,1,0,0,Dengue
+30,Male,99.9,Normal,Prediabetic,82.9,0,0,1,0,0,0,1,1,Migraine
+71,Female,106.0,Elevated,Normal,54.0,1,0,1,1,1,0,0,1,Typhoid
+32,Male,99.0,High,Normal,58.1,1,0,0,1,0,1,1,0,Gastritis
+70,Male,99.2,High,Diabetic,81.4,0,0,1,1,1,0,0,1,Hypertension
+48,Female,100.4,Elevated,Normal,93.9,0,0,0,0,1,1,1,0,Gastritis
+34,Female,98.9,High,Diabetic,65.7,0,0,1,1,0,0,0,1,Diabetes
+24,Male,103.7,Normal,Prediabetic,55.2,1,0,1,1,1,0,0,1,Dengue
+65,Male,98.9,High,Normal,84.5,0,1,0,0,1,1,0,1,Hypertension
+79,Male,102.8,High,Normal,89.1,1,1,1,1,0,0,0,0,Flu
+27,Female,104.5,High,Normal,66.7,1,0,1,1,0,0,1,0,Viral Fever
+57,Male,99.3,Normal,Normal,83.7,0,0,1,1,1,1,0,1,Migraine
+42,Male,98.8,Elevated,Diabetic,56.5,0,0,0,1,0,0,0,0,Diabetes
+12,Male,104.9,Normal,Diabetic,45.8,1,0,1,1,1,0,1,0,Typhoid
+83,Male,99.2,High,Normal,85.9,0,0,0,1,0,0,0,1,Hypertension
+74,Male,102.0,High,Normal,49.4,1,0,1,1,1,0,0,0,Flu
+54,Male,98.7,High,Normal,99.5,1,0,1,0,0,1,1,1,Migraine
+39,Female,104.5,Normal,Normal,98.0,1,0,1,1,1,1,1,1,Dengue
+73,Male,102.4,Normal,Normal,57.7,1,1,1,1,1,0,0,0,Flu
+84,Female,99.1,High,Normal,76.3,0,0,1,1,1,0,0,1,Hypertension
+63,Female,98.8,Normal,Normal,92.3,0,0,1,1,0,1,0,1,Migraine
+62,Female,99.8,Normal,Normal,75.9,0,0,1,0,1,1,1,1,Migraine
+28,Female,99.2,Normal,Normal,73.1,0,1,1,1,0,0,0,0,Common Cold
+26,Female,99.1,Elevated,Normal,89.4,0,0,1,1,0,0,0,0,Common Cold
+13,Female,103.2,Normal,Normal,61.7,1,1,1,1,1,0,0,0,Flu
+46,Male,99.4,High,Normal,65.8,0,0,0,0,0,0,0,0,Hypertension
+59,Female,104.4,Elevated,Normal,60.5,1,0,1,1,0,1,1,0,Typhoid
+35,Male,99.5,Elevated,Prediabetic,75.2,0,0,1,0,0,0,0,1,Diabetes
+48,Male,100.0,Elevated,Normal,62.4,0,0,1,0,0,1,1,1,Migraine
+57,Female,100.2,Normal,Normal,89.2,0,0,0,0,0,1,0,0,Gastritis
+17,Male,99.6,Normal,Normal,54.9,0,1,0,1,1,0,0,0,Common Cold
+55,Female,103.6,Elevated,Normal,78.0,1,0,1,1,1,1,1,0,Typhoid
+43,Female,98.9,High,Diabetic,68.0,0,1,1,0,0,1,0,0,Diabetes
+63,Female,99.1,Normal,Normal,81.6,0,0,1,1,0,0,1,1,Common Cold
+27,Male,99.7,Normal,Diabetic,76.0,0,0,0,0,0,1,1,1,Gastritis
+35,Female,98.8,Normal,Diabetic,67.7,0,0,1,1,1,0,0,0,Diabetes
+54,Female,102.6,Elevated,Normal,76.1,1,0,1,0,1,0,0,1,Viral Fever
+65,Male,104.0,Elevated,Normal,84.8,1,0,1,1,1,0,1,1,Dengue
+13,Male,103.2,Elevated,Normal,73.7,1,0,1,0,1,1,0,1,Dengue
+41,Male,99.2,High,Prediabetic,86.7,0,0,1,0,1,0,0,0,Hypertension
+64,Male,99.3,Elevated,Diabetic,80.9,0,0,0,1,0,0,0,1,Diabetes
+75,Male,99.0,High,Prediabetic,50.5,0,1,0,0,0,0,0,0,Hypertension
+45,Male,100.0,Normal,Diabetic,87.4,0,1,0,0,0,0,0,0,Common Cold
+50,Female,103.8,Elevated,Prediabetic,97.8,1,0,1,1,1,1,1,0,Typhoid
+75,Female,98.8,Very High,Normal,62.1,0,0,1,0,0,0,0,1,Hypertension
+51,Male,98.8,Normal,Normal,83.0,0,0,0,1,1,0,0,0,Migraine
+23,Female,99.1,Elevated,Normal,63.5,0,0,1,1,1,0,0,0,Common Cold
+36,Male,98.7,Normal,Diabetic,91.2,0,0,0,1,0,0,0,1,Diabetes
+37,Male,99.2,High,Diabetic,72.8,0,0,0,1,0,0,0,0,Diabetes
+42,Female,98.7,High,Prediabetic,77.8,0,0,0,1,0,0,0,1,Hypertension
+48,Male,105.1,Normal,Normal,51.2,1,0,1,1,1,1,1,1,Typhoid
+33,Male,98.6,Normal,Normal,93.3,0,0,1,0,1,1,0,0,Migraine
+33,Female,99.7,High,Prediabetic,76.1,0,0,0,0,0,0,0,0,Diabetes
+9,Female,103.2,Elevated,Prediabetic,21.2,1,1,1,1,1,0,0,0,Flu
+39,Male,104.0,High,Normal,82.3,1,0,0,1,1,1,1,1,Typhoid
+18,Female,105.0,High,Normal,65.7,1,0,0,1,1,1,1,0,Typhoid
+50,Male,99.9,Elevated,Prediabetic,72.2,0,0,1,1,0,0,0,1,Migraine
+18,Male,104.6,Normal,Normal,95.8,1,0,1,1,1,0,0,0,Viral Fever
+64,Male,98.7,High,Prediabetic,52.6,0,0,1,1,0,0,0,1,Hypertension
+63,Male,99.8,Normal,Normal,65.6,0,0,0,1,1,1,1,0,Gastritis
+68,Male,99.9,High,Prediabetic,50.3,0,0,1,0,0,0,0,1,Migraine
+71,Female,99.5,Elevated,Prediabetic,81.8,0,0,0,0,1,1,1,0,Gastritis
+67,Male,105.3,High,Normal,67.1,1,0,1,1,1,1,0,1,Typhoid
+59,Female,99.0,Normal,Prediabetic,64.9,0,1,0,0,0,0,0,0,Common Cold
+48,Male,99.9,Elevated,Prediabetic,70.8,0,0,1,0,1,1,1,1,Migraine
+79,Female,105.7,Elevated,Diabetic,74.7,1,0,1,1,1,0,1,1,Typhoid
+44,Male,99.1,Normal,Normal,76.6,0,0,1,0,1,1,1,1,Migraine
+18,Female,99.6,Normal,Normal,66.7,0,1,1,0,1,1,0,0,Common Cold
+26,Male,99.2,Normal,Normal,72.5,0,0,1,1,1,0,0,1,Migraine
+27,Female,99.1,Normal,Prediabetic,85.0,0,0,1,0,1,1,0,1,Migraine
+47,Female,100.1,Normal,Normal,58.1,1,0,1,0,1,1,0,0,Gastritis
+67,Male,99.4,Normal,Normal,74.6,0,0,1,0,0,0,0,0,Migraine
+27,Female,99.3,Normal,Normal,50.5,0,0,1,0,0,0,1,1,Migraine
+43,Male,102.5,Normal,Normal,55.4,1,0,1,0,1,0,0,0,Flu
+26,Female,105.0,High,Prediabetic,68.0,1,1,1,1,0,0,0,1,Dengue
+65,Female,103.0,Normal,Normal,63.4,1,1,1,1,1,0,0,0,Dengue
+36,Male,102.8,Elevated,Normal,79.4,1,1,0,1,1,0,0,0,Flu
+80,Male,103.9,High,Normal,87.7,1,0,0,1,0,1,1,1,Typhoid
+72,Male,98.7,High,Diabetic,76.1,0,0,0,1,0,1,0,0,Diabetes
+62,Male,103.5,High,Prediabetic,54.4,1,0,1,1,1,1,0,0,Dengue
+73,Female,99.8,Elevated,Normal,85.5,0,0,0,1,0,0,0,0,Gastritis
+57,Female,101.2,Elevated,Normal,93.6,1,1,1,1,1,0,0,0,Flu
+24,Female,104.0,Elevated,Normal,90.8,1,0,1,1,1,1,0,0,Dengue
+54,Female,99.1,High,Normal,59.9,1,0,1,1,1,0,0,0,Hypertension
+38,Male,100.5,High,Normal,73.6,1,0,0,1,0,1,1,1,Gastritis
+14,Female,104.2,Elevated,Normal,73.4,1,0,1,1,0,0,0,1,Typhoid
+66,Male,104.4,Elevated,Diabetic,63.0,1,0,1,1,1,1,0,1,Dengue
+74,Male,99.8,Normal,Normal,73.1,1,1,0,0,0,1,0,0,Gastritis
+30,Male,103.0,Normal,Normal,79.7,1,1,0,1,1,0,0,0,Flu
+50,Male,99.7,Normal,Diabetic,74.2,0,0,0,1,0,0,0,0,Diabetes
+71,Male,103.8,Elevated,Normal,60.1,1,0,1,1,1,0,1,1,Typhoid
+54,Female,103.4,Elevated,Prediabetic,52.7,1,0,1,0,1,1,0,1,Dengue
+48,Female,99.1,Normal,Normal,66.8,0,0,1,0,0,0,0,1,Migraine
+56,Female,99.3,Elevated,Normal,72.3,0,0,1,1,0,0,1,1,Migraine
+25,Male,99.2,Normal,Normal,95.4,0,1,1,1,0,0,0,0,Common Cold
+67,Female,99.6,Elevated,Normal,67.4,0,0,1,1,0,1,1,0,Migraine
+41,Male,102.6,Normal,Normal,70.5,1,1,0,1,1,0,0,1,Viral Fever
+53,Male,99.7,High,Diabetic,79.5,0,0,0,1,0,0,0,0,Diabetes
+29,Female,103.3,Normal,Normal,90.9,1,1,1,1,1,1,1,0,Dengue
+65,Female,98.7,Normal,Diabetic,75.5,0,0,0,1,1,0,0,1,Diabetes
+42,Male,99.5,Normal,Normal,96.9,0,0,1,0,0,0,0,0,Gastritis
+47,Male,99.8,High,Diabetic,97.0,0,0,1,1,0,1,0,1,Migraine
+42,Female,102.1,Normal,Normal,79.3,1,1,1,1,1,0,0,0,Flu
+31,Female,100.0,Normal,Normal,78.0,0,1,1,0,1,0,0,0,Common Cold
+38,Female,103.6,Normal,Normal,59.5,1,1,1,1,0,0,1,0,Flu
+13,Male,105.3,High,Normal,60.8,1,0,1,1,1,1,1,0,Typhoid
+70,Female,102.1,Normal,Normal,70.2,1,0,1,1,1,1,0,1,Viral Fever
+31,Female,99.1,Elevated,Diabetic,74.4,0,0,1,0,0,0,0,1,Diabetes
+79,Male,99.2,High,Diabetic,85.4,0,0,1,1,0,0,0,1,Hypertension
+24,Female,100.0,Normal,Normal,90.5,1,1,0,1,0,0,0,0,Common Cold
+44,Female,98.7,Elevated,Normal,95.0,0,1,0,1,0,0,0,0,Common Cold
+61,Male,98.9,Normal,Normal,97.9,0,0,0,1,0,0,1,0,Gastritis
+48,Male,104.8,High,Normal,65.3,1,0,1,1,1,1,1,1,Typhoid
+53,Female,104.9,Elevated,Diabetic,96.2,1,0,1,1,1,0,1,1,Dengue
+42,Male,104.1,Elevated,Normal,97.4,1,0,1,1,1,0,0,1,Dengue
+41,Male,99.6,Elevated,Diabetic,97.7,0,0,1,1,0,0,0,1,Diabetes
+37,Male,99.6,Normal,Normal,60.7,0,1,1,1,1,0,0,0,Common Cold
+27,Male,103.0,Normal,Diabetic,51.0,1,0,1,0,1,1,1,0,Dengue
+77,Male,104.9,Normal,Diabetic,67.9,1,0,1,1,1,0,0,0,Typhoid
+12,Male,105.1,Elevated,Normal,56.6,1,0,0,1,0,1,0,0,Typhoid
+50,Female,104.0,Normal,Prediabetic,87.7,1,0,1,0,1,0,0,1,Viral Fever
+51,Male,101.6,Normal,Normal,70.1,1,1,1,1,0,0,0,0,Flu
+77,Male,101.3,Normal,Normal,67.4,1,1,1,1,1,0,0,0,Flu
+56,Female,104.5,High,Normal,74.4,1,0,1,1,1,1,1,0,Typhoid
+52,Male,104.3,Normal,Normal,55.1,1,0,1,1,0,0,1,0,Typhoid
+73,Female,99.9,Normal,Normal,64.9,0,0,1,1,0,1,1,1,Gastritis
+43,Female,105.2,Normal,Diabetic,65.0,1,0,0,1,1,1,0,1,Dengue
+70,Female,105.1,High,Normal,52.5,1,0,1,1,1,0,1,1,Dengue
+12,Male,102.8,Normal,Normal,59.9,1,1,0,1,0,0,0,0,Viral Fever
+55,Male,99.4,High,Normal,73.6,0,1,1,1,0,0,0,0,Common Cold
+41,Male,99.0,Normal,Prediabetic,94.4,0,0,1,1,0,0,0,0,Migraine
+49,Male,100.0,Normal,Normal,96.9,1,0,0,0,0,0,1,0,Gastritis
+62,Female,105.1,Elevated,Normal,92.0,1,0,1,1,0,0,1,0,Typhoid
+37,Male,105.2,High,Normal,95.4,1,0,1,1,1,0,1,0,Typhoid
+10,Female,102.7,Normal,Normal,26.4,1,1,1,1,1,0,0,1,Flu
+56,Female,99.7,Elevated,Diabetic,97.0,0,0,0,0,0,0,0,0,Diabetes
+60,Female,98.7,High,Diabetic,66.6,0,0,0,0,1,0,0,1,Hypertension
+24,Female,100.0,Normal,Normal,66.1,1,1,0,1,0,0,0,0,Common Cold
+59,Male,103.7,Normal,Normal,88.9,1,1,0,1,1,0,0,0,Flu
+13,Female,104.4,High,Normal,63.8,1,1,1,1,1,0,1,1,Viral Fever
+31,Male,99.6,High,Normal,85.7,0,0,1,0,1,0,0,0,Migraine
+65,Female,102.1,Normal,Normal,77.6,1,0,1,1,1,1,0,0,Viral Fever
+70,Male,98.9,High,Diabetic,61.8,0,0,0,1,0,0,0,0,Diabetes
+58,Female,99.4,Normal,Normal,94.7,0,1,0,0,0,0,0,1,Common Cold
+66,Male,98.7,High,Normal,79.4,0,0,0,1,0,0,0,1,Hypertension
+19,Female,103.1,High,Normal,96.2,1,0,1,0,1,1,1,1,Dengue
+70,Male,104.9,Elevated,Normal,57.8,1,0,1,1,1,1,1,0,Typhoid
+33,Male,98.9,Elevated,Diabetic,62.6,0,0,0,1,0,0,0,1,Diabetes
+35,Male,104.7,Elevated,Normal,51.0,1,0,1,1,1,1,0,1,Dengue
+64,Female,99.3,Very High,Prediabetic,54.0,0,0,1,0,0,1,0,0,Hypertension
+41,Male,104.1,Normal,Normal,71.3,1,1,1,1,1,0,0,0,Viral Fever
+50,Female,104.7,Normal,Normal,56.0,1,0,1,1,1,1,0,0,Dengue
+50,Female,99.5,Normal,Prediabetic,61.8,0,0,1,0,0,0,0,1,Migraine
+45,Female,99.0,Normal,Normal,76.1,0,0,1,1,0,0,1,0,Migraine
+71,Female,99.2,Normal,Prediabetic,45.6,0,0,0,0,0,1,1,1,Gastritis
+60,Male,98.6,High,Diabetic,71.8,0,0,1,0,1,0,0,1,Hypertension
+55,Female,99.3,High,Normal,80.5,0,0,1,0,0,0,0,1,Hypertension
+59,Male,99.9,Normal,Normal,57.3,0,1,1,1,1,1,1,0,Migraine
+60,Male,99.0,High,Normal,76.9,0,0,1,0,0,0,0,1,Hypertension
+68,Female,98.7,Very High,Prediabetic,86.2,0,0,1,1,1,0,0,1,Hypertension
+17,Male,99.1,Normal,Prediabetic,53.4,0,0,1,0,0,1,1,0,Migraine
+6,Male,99.6,Normal,Prediabetic,43.6,1,1,0,1,1,0,0,0,Common Cold
+77,Male,103.2,Normal,Normal,71.5,1,1,1,1,1,0,1,0,Flu
+19,Male,100.3,Normal,Normal,94.8,0,1,1,1,0,0,0,0,Common Cold
+80,Male,99.1,Very High,Normal,61.9,0,0,1,0,0,0,0,0,Hypertension
+15,Female,103.7,Elevated,Normal,60.0,1,1,1,1,0,0,0,1,Flu
+20,Female,103.5,High,Prediabetic,78.6,1,0,1,1,1,1,1,0,Typhoid
+25,Female,102.7,Elevated,Normal,70.9,1,0,1,0,0,0,1,1,Viral Fever
+34,Female,102.4,Elevated,Normal,98.9,1,1,0,0,1,0,0,0,Viral Fever
+54,Female,98.7,Very High,Prediabetic,85.5,0,0,1,1,0,0,0,1,Hypertension
+71,Male,103.5,Normal,Normal,66.0,1,0,0,1,1,0,1,0,Typhoid
+63,Male,102.0,Elevated,Normal,67.9,1,1,1,1,1,0,1,0,Flu
+10,Female,103.4,Elevated,Normal,21.8,1,1,1,1,1,0,0,0,Dengue
+49,Male,99.6,Normal,Normal,66.8,1,0,0,0,0,1,0,0,Gastritis
+36,Female,99.6,Normal,Normal,76.2,0,0,0,0,1,1,1,1,Migraine
+58,Male,99.1,Elevated,Normal,58.3,0,0,1,0,0,0,1,1,Gastritis
+31,Male,99.4,High,Diabetic,87.6,0,0,1,1,0,0,0,0,Diabetes
+48,Male,104.0,Elevated,Normal,90.1,1,0,1,1,1,0,1,1,Typhoid
+31,Male,99.2,High,Normal,78.8,0,0,1,1,0,0,0,0,Migraine
+48,Female,98.7,High,Prediabetic,87.9,0,0,0,1,0,0,1,1,Hypertension
+58,Male,102.2,Elevated,Normal,57.1,1,0,1,1,1,0,0,1,Viral Fever
+52,Female,104.8,Elevated,Normal,54.7,1,0,1,1,0,0,0,0,Viral Fever
+69,Female,104.1,Elevated,Prediabetic,64.5,1,0,1,1,1,0,0,0,Dengue
+33,Male,103.3,Normal,Prediabetic,73.4,1,0,1,1,1,0,0,1,Viral Fever
+70,Female,105.5,Elevated,Normal,82.7,1,0,0,1,1,0,1,0,Typhoid
+24,Male,99.8,Elevated,Normal,80.4,0,1,0,1,1,0,0,0,Common Cold
+65,Female,99.6,Normal,Diabetic,62.0,0,0,1,1,0,1,1,0,Diabetes
+17,Female,104.0,Normal,Normal,47.4,1,0,0,1,1,0,1,1,Dengue
+27,Male,104.0,Normal,Normal,69.9,1,0,0,1,1,1,0,0,Dengue
+77,Male,98.8,Elevated,Diabetic,49.7,0,0,1,0,1,0,0,0,Diabetes
+69,Male,99.4,High,Normal,86.2,0,0,0,0,0,0,1,0,Hypertension
+48,Female,99.2,High,Prediabetic,57.7,0,0,1,1,0,0,0,0,Hypertension
+42,Male,99.4,High,Diabetic,80.2,0,0,0,0,0,0,0,0,Diabetes
+5,Female,103.1,High,Prediabetic,41.2,1,0,1,1,1,0,0,1,Flu
+27,Female,99.5,Normal,Normal,74.9,0,0,1,1,0,1,0,0,Migraine
+64,Female,98.8,High,Prediabetic,67.5,1,0,1,0,0,0,0,0,Hypertension
+53,Female,99.1,Normal,Normal,95.3,0,1,0,0,0,0,0,0,Common Cold
+14,Male,103.5,High,Normal,63.6,1,0,1,1,1,1,1,0,Dengue
+59,Female,99.1,Elevated,Normal,65.0,0,0,1,1,0,1,1,0,Migraine
+35,Female,104.2,Elevated,Prediabetic,54.8,1,0,1,1,1,1,1,0,Typhoid
+40,Male,101.4,High,Normal,74.7,1,1,1,1,1,0,0,1,Flu
+22,Male,99.9,Normal,Normal,79.6,0,1,0,1,0,0,0,0,Common Cold
+30,Female,99.9,Elevated,Normal,61.6,0,1,1,1,1,0,0,0,Common Cold
+31,Male,98.6,Normal,Prediabetic,55.0,1,1,0,1,0,0,0,0,Common Cold
+64,Female,103.9,Elevated,Normal,62.4,1,0,1,0,1,0,0,0,Viral Fever
+13,Female,102.2,Normal,Normal,46.2,1,1,1,1,0,0,0,0,Flu
+46,Female,99.9,Elevated,Prediabetic,90.3,0,0,0,0,0,1,1,0,Gastritis
+65,Male,98.9,High,Prediabetic,47.8,0,0,0,1,0,0,0,0,Hypertension
+44,Female,100.4,High,Normal,81.1,0,0,0,1,1,1,0,0,Gastritis
+37,Male,104.9,High,Prediabetic,58.3,1,0,1,1,1,1,0,0,Dengue
+75,Male,99.1,Normal,Diabetic,70.4,0,1,0,1,0,0,0,1,Diabetes
+67,Male,98.9,Elevated,Diabetic,75.2,0,0,0,0,0,0,0,1,Diabetes
+25,Male,104.1,Normal,Normal,64.5,1,1,1,1,1,1,0,0,Dengue
+21,Male,103.5,Normal,Normal,91.5,1,1,1,1,0,0,1,0,Flu
+68,Male,99.5,Elevated,Diabetic,68.6,0,1,0,1,0,0,0,1,Diabetes
+59,Male,105.0,Normal,Normal,67.5,1,1,1,1,1,0,1,1,Dengue
+35,Female,99.2,Very High,Normal,66.4,0,0,0,1,1,0,0,0,Hypertension
+6,Female,103.8,Normal,Normal,22.6,1,1,1,1,1,0,0,1,Flu
+65,Female,98.8,High,Diabetic,60.3,0,1,0,1,1,0,0,1,Hypertension
+51,Male,104.4,Normal,Prediabetic,60.5,1,1,1,1,1,1,0,0,Viral Fever
+24,Male,100.0,Normal,Normal,90.7,1,0,1,0,0,0,0,0,Migraine
+32,Male,102.5,High,Prediabetic,76.0,1,1,1,1,1,1,0,0,Flu
+8,Female,99.7,Normal,Normal,30.5,0,1,0,1,1,0,0,0,Common Cold
+75,Male,105.0,Normal,Normal,67.9,1,0,1,1,1,0,1,0,Typhoid
+53,Male,102.5,Normal,Prediabetic,93.8,1,0,1,0,0,0,0,1,Viral Fever
+44,Female,103.2,Normal,Prediabetic,72.3,1,1,1,1,1,0,1,0,Flu
+75,Female,103.8,High,Diabetic,81.9,1,0,1,1,1,1,0,1,Typhoid
+32,Male,104.0,High,Normal,98.7,1,0,1,1,1,0,0,0,Viral Fever
+75,Female,98.9,Normal,Normal,86.7,1,0,1,0,1,1,1,0,Gastritis
+50,Male,99.3,High,Prediabetic,52.4,0,1,1,1,0,1,0,0,Hypertension
+59,Female,101.9,Normal,Normal,76.9,1,1,1,1,1,0,0,0,Flu
+11,Male,104.6,Normal,Normal,25.4,1,0,1,1,1,1,0,0,Viral Fever
+25,Male,99.0,Normal,Normal,80.0,0,1,1,1,0,0,0,0,Common Cold
+16,Female,103.4,Elevated,Normal,51.6,1,1,1,1,1,0,0,0,Flu
+64,Male,103.3,Normal,Diabetic,50.2,1,1,1,1,1,0,0,1,Viral Fever
+67,Female,99.9,Normal,Normal,61.6,0,1,1,0,0,0,0,0,Common Cold
+52,Female,103.8,Elevated,Prediabetic,58.9,1,0,0,1,1,1,1,1,Typhoid
+40,Female,100.4,Normal,Normal,93.3,1,1,1,1,1,0,0,0,Common Cold
+74,Male,99.4,Very High,Normal,57.1,0,0,1,0,0,0,0,0,Hypertension
+37,Female,100.1,Normal,Normal,86.2,0,0,1,1,0,1,1,0,Gastritis
+42,Male,99.4,Elevated,Diabetic,70.8,0,0,0,0,1,0,0,1,Diabetes
+25,Female,103.5,Normal,Diabetic,90.2,1,1,0,1,0,0,1,0,Flu
+62,Male,98.8,High,Diabetic,59.7,0,0,1,1,1,0,0,0,Diabetes
+51,Female,100.4,Normal,Normal,86.6,1,0,0,1,0,1,1,1,Gastritis
+52,Male,102.7,Normal,Normal,83.2,1,0,0,1,0,1,1,1,Viral Fever
+51,Male,98.7,High,Diabetic,60.4,0,0,1,1,1,0,1,0,Diabetes
+6,Female,102.5,Normal,Prediabetic,28.0,1,1,1,1,1,0,0,0,Flu
+65,Female,99.5,Normal,Normal,54.8,0,0,1,0,0,1,1,0,Gastritis
+18,Male,98.6,Normal,Normal,73.3,1,1,0,1,0,0,0,1,Common Cold
+76,Female,105.3,Normal,Normal,88.3,1,0,1,1,1,1,0,0,Typhoid
+19,Female,101.0,Normal,Normal,89.3,1,1,1,1,1,0,0,0,Flu
+12,Male,104.2,Elevated,Normal,55.7,1,1,0,1,1,0,0,0,Viral Fever
+12,Male,103.2,Normal,Diabetic,52.0,1,1,1,1,0,0,0,0,Viral Fever
+45,Male,103.6,Normal,Normal,54.5,1,0,0,1,1,0,1,0,Viral Fever
+41,Male,99.5,Normal,Normal,63.5,0,0,1,0,1,0,1,1,Migraine
+21,Male,100.1,Normal,Normal,56.3,0,1,1,0,0,0,0,0,Common Cold
+65,Male,105.3,Normal,Normal,89.2,1,0,1,1,1,1,0,1,Typhoid
+83,Male,99.3,High,Normal,63.1,0,0,1,1,0,0,0,0,Hypertension
+15,Female,103.3,Elevated,Normal,69.6,1,0,1,1,1,0,1,0,Dengue
+56,Female,105.5,Elevated,Prediabetic,77.0,1,0,0,1,1,0,1,1,Typhoid
+26,Male,103.9,Normal,Prediabetic,60.6,1,0,1,1,1,0,1,0,Typhoid
+76,Female,99.6,Elevated,Diabetic,51.6,0,0,0,1,0,0,0,0,Diabetes
+46,Female,103.9,Elevated,Normal,58.3,1,0,1,1,1,0,1,0,Dengue
+10,Female,103.8,High,Normal,30.4,1,0,1,1,1,1,1,1,Typhoid
+56,Female,99.4,Normal,Normal,70.1,0,0,1,1,0,1,1,1,Migraine
+48,Male,99.0,High,Diabetic,91.5,0,0,0,1,1,1,1,0,Diabetes
+60,Female,99.6,High,Normal,61.3,0,0,1,0,0,0,1,1,Migraine
+28,Female,98.8,Normal,Normal,92.9,0,0,0,1,0,1,1,0,Gastritis
+46,Male,102.8,Normal,Normal,83.6,1,1,1,1,1,1,1,0,Flu
+6,Female,101.6,Elevated,Normal,29.4,1,0,1,1,1,0,0,0,Flu
+39,Female,105.4,Normal,Prediabetic,89.3,1,0,1,1,1,0,0,0,Dengue
+5,Male,100.4,Normal,Normal,36.0,0,1,1,1,1,0,0,0,Common Cold
+58,Male,99.2,Normal,Prediabetic,56.0,1,1,1,1,0,0,1,0,Common Cold
+48,Female,99.3,High,Diabetic,69.1,0,0,0,1,0,0,0,0,Diabetes
+28,Female,104.6,Normal,Diabetic,86.2,1,1,1,1,0,0,0,0,Viral Fever
+29,Male,99.0,Normal,Normal,56.1,0,0,1,0,1,1,1,0,Migraine
+75,Male,104.3,Normal,Prediabetic,47.7,1,0,1,0,1,1,0,0,Typhoid
+39,Male,103.0,Normal,Prediabetic,82.0,1,0,1,1,1,0,0,1,Dengue
+18,Male,100.0,Normal,Prediabetic,55.2,0,0,1,1,0,1,0,1,Migraine
+11,Male,105.2,Normal,Normal,32.5,1,0,1,1,1,0,0,0,Dengue
+81,Female,99.2,High,Normal,72.5,0,0,0,0,0,0,0,0,Hypertension
+37,Female,99.4,Very High,Diabetic,51.4,0,0,0,1,0,1,0,1,Hypertension
+42,Male,99.1,Elevated,Diabetic,62.9,0,0,0,0,0,0,0,0,Diabetes
+43,Male,99.0,High,Diabetic,80.1,0,0,0,1,0,0,0,0,Diabetes
+35,Female,100.1,Normal,Normal,93.9,0,1,0,1,1,1,1,0,Gastritis
+20,Male,99.9,Elevated,Normal,67.2,0,0,1,0,0,0,1,0,Migraine
+22,Male,105.4,Normal,Normal,56.0,1,0,1,1,1,0,0,1,Dengue
+68,Male,102.1,Elevated,Normal,50.3,1,1,0,1,1,0,0,0,Flu
+51,Male,99.1,Normal,Normal,89.7,0,0,0,0,0,1,1,0,Gastritis
+72,Female,105.1,Normal,Diabetic,53.9,1,0,0,1,1,0,1,0,Typhoid
+68,Male,105.4,Elevated,Diabetic,82.2,1,0,0,1,1,1,1,0,Typhoid
+37,Female,99.0,Normal,Normal,88.1,0,0,1,1,0,0,0,0,Common Cold
+38,Female,104.0,Elevated,Normal,61.0,1,1,1,0,1,0,0,0,Viral Fever
+66,Male,104.1,Normal,Prediabetic,45.3,1,0,1,0,1,0,1,0,Viral Fever
+61,Male,98.8,Elevated,Prediabetic,86.2,0,1,1,1,0,0,0,0,Common Cold
+60,Male,98.7,High,Normal,77.3,0,0,1,0,0,0,0,0,Hypertension
+50,Female,101.5,High,Normal,51.6,1,0,1,0,1,0,1,0,Flu
+76,Male,101.6,Normal,Normal,65.7,1,1,1,1,1,1,1,0,Flu
+79,Male,99.4,High,Prediabetic,52.3,0,0,1,0,1,0,0,1,Hypertension
+10,Male,99.9,Normal,Prediabetic,25.2,0,1,0,1,0,0,0,0,Common Cold
+79,Female,98.7,High,Diabetic,80.6,0,0,0,1,0,0,0,1,Hypertension
+25,Female,102.9,High,Normal,72.8,1,0,1,1,1,0,0,0,Viral Fever
+28,Male,103.9,Normal,Normal,69.1,1,1,1,1,1,0,0,1,Flu
+64,Female,99.3,Normal,Normal,84.8,1,0,0,0,0,1,1,1,Gastritis
+53,Male,100.1,Elevated,Diabetic,60.8,1,0,1,1,0,0,1,0,Gastritis
+22,Female,99.7,Normal,Normal,75.0,1,0,1,1,1,0,1,1,Migraine
+47,Female,98.8,Elevated,Diabetic,52.2,0,0,0,0,0,0,1,0,Diabetes
+40,Male,99.5,Very High,Normal,50.3,0,0,1,0,0,0,0,1,Hypertension
+51,Female,105.3,Normal,Normal,76.7,1,1,1,1,0,1,1,0,Typhoid
+62,Male,99.5,Elevated,Normal,60.6,0,0,1,1,1,0,0,1,Migraine
+36,Male,99.3,Normal,Diabetic,75.2,0,0,1,1,0,0,0,1,Diabetes
+63,Male,99.0,High,Prediabetic,75.7,0,0,0,0,0,0,0,0,Hypertension
+78,Male,99.0,High,Diabetic,75.7,0,0,1,1,0,0,0,1,Hypertension
+66,Female,99.2,Elevated,Normal,79.9,0,0,1,1,0,1,0,1,Migraine
+65,Female,99.8,Normal,Normal,75.3,0,1,1,1,0,0,0,0,Common Cold
+40,Female,103.4,Normal,Prediabetic,50.9,1,1,1,1,0,1,1,0,Flu
+72,Female,103.5,Normal,Normal,49.0,1,1,1,1,0,0,0,0,Flu
+28,Female,100.4,Normal,Normal,57.3,0,1,1,0,0,0,0,0,Common Cold
+74,Male,101.2,High,Normal,61.8,1,1,0,1,1,0,0,0,Flu
+68,Female,103.6,High,Normal,89.7,1,0,0,1,1,0,1,0,Typhoid
+37,Female,102.1,Elevated,Prediabetic,56.4,1,0,0,1,1,0,0,0,Viral Fever
+60,Male,103.3,High,Prediabetic,99.1,1,1,0,1,0,0,0,0,Viral Fever
+26,Female,99.4,High,Diabetic,84.1,0,0,0,1,0,0,0,0,Diabetes
+13,Female,99.1,Normal,Normal,72.3,0,1,1,0,0,0,0,0,Common Cold
+12,Female,100.0,Normal,Normal,73.5,1,1,1,1,0,0,0,0,Common Cold
+16,Male,99.3,Normal,Normal,64.5,1,1,1,0,0,0,0,1,Common Cold
+64,Female,98.9,Normal,Diabetic,54.8,0,0,1,1,1,1,0,0,Migraine
+62,Male,104.4,High,Diabetic,76.4,1,1,1,1,0,1,1,0,Typhoid
+41,Male,103.3,High,Normal,72.8,1,1,0,1,1,1,1,0,Viral Fever
+19,Female,99.1,Normal,Prediabetic,69.5,0,1,1,1,0,0,1,0,Migraine
+43,Male,99.2,Normal,Prediabetic,81.1,0,0,0,0,0,0,0,1,Gastritis
+24,Male,105.1,Normal,Prediabetic,97.5,1,0,1,1,1,1,0,1,Dengue
+25,Female,104.2,Elevated,Normal,99.4,1,0,1,1,1,0,1,1,Dengue
+41,Male,103.9,High,Normal,51.8,0,0,1,1,0,1,0,0,Typhoid
+17,Female,101.6,Normal,Normal,67.4,1,1,1,1,0,0,0,0,Flu
+29,Male,102.2,Elevated,Diabetic,70.5,1,1,1,1,1,0,0,0,Flu
+16,Male,99.8,Elevated,Normal,67.1,1,0,1,1,0,0,0,1,Migraine
+70,Male,105.1,High,Normal,61.0,1,0,1,1,1,1,1,1,Dengue
+19,Female,102.3,Normal,Normal,93.4,1,1,1,1,1,0,0,0,Flu
+41,Male,99.5,High,Prediabetic,87.1,0,0,1,1,0,0,0,0,Hypertension
+34,Male,98.6,Elevated,Diabetic,99.5,0,0,0,1,0,0,0,0,Diabetes
+30,Female,104.7,High,Normal,66.5,1,0,1,1,1,0,1,1,Typhoid
+6,Female,99.1,Normal,Prediabetic,36.8,0,1,1,1,1,0,0,0,Common Cold
+32,Female,99.4,Normal,Normal,64.7,1,0,1,0,0,0,0,0,Gastritis
+53,Female,99.1,Elevated,Normal,87.9,0,0,1,1,1,1,1,1,Migraine
+44,Female,99.5,High,Diabetic,86.1,0,0,0,1,1,0,0,1,Diabetes
+54,Female,99.5,High,Diabetic,96.7,0,0,0,1,0,0,0,1,Diabetes
+45,Female,103.1,Normal,Normal,93.7,1,0,1,1,1,0,1,1,Dengue
+49,Male,99.8,High,Normal,59.6,0,0,1,0,1,0,1,1,Migraine
+61,Female,104.4,Normal,Normal,81.0,1,0,1,1,1,0,0,0,Viral Fever
+65,Male,100.0,Normal,Normal,89.2,0,1,0,1,1,0,0,0,Common Cold
+54,Male,98.9,Normal,Prediabetic,82.6,0,0,1,0,0,0,1,1,Migraine
+74,Male,105.0,Elevated,Normal,76.7,1,0,1,1,1,0,1,0,Typhoid
+49,Female,99.2,Normal,Normal,99.5,0,0,1,0,1,0,1,1,Migraine
+57,Male,102.6,Normal,Normal,59.6,1,1,1,1,0,0,0,0,Flu
+41,Female,103.6,Normal,Prediabetic,70.2,1,1,1,0,1,0,0,0,Flu
+46,Female,98.7,High,Diabetic,54.7,0,0,0,0,0,0,0,0,Hypertension
+70,Male,103.4,Normal,Prediabetic,58.1,1,0,1,1,1,0,0,0,Viral Fever
+10,Female,103.7,Elevated,Normal,29.0,1,0,1,1,1,0,1,0,Typhoid
+68,Male,100.3,Normal,Normal,59.6,0,1,1,1,0,0,0,0,Common Cold
+23,Male,105.4,Elevated,Normal,55.7,1,0,1,1,1,1,1,1,Typhoid
+62,Male,105.1,High,Prediabetic,84.4,1,0,1,1,1,0,1,1,Dengue
+45,Female,99.2,Elevated,Normal,81.3,1,0,1,0,0,1,0,1,Migraine
+40,Male,100.2,Normal,Normal,67.6,0,1,1,0,0,0,1,0,Common Cold
+38,Male,99.8,Normal,Normal,61.9,0,0,1,1,1,1,1,0,Migraine
+30,Male,104.9,Normal,Diabetic,84.1,1,0,1,1,0,0,1,0,Typhoid
+64,Male,99.6,Normal,Diabetic,71.3,0,1,1,0,0,0,0,1,Diabetes
+78,Male,104.3,High,Normal,78.6,1,0,1,1,1,1,1,0,Typhoid
+43,Male,104.0,Normal,Normal,50.9,1,0,0,1,1,1,1,1,Typhoid
+39,Female,99.2,High,Normal,72.3,1,0,1,1,0,0,0,0,Migraine
+53,Female,99.0,Normal,Normal,65.3,1,1,1,0,0,0,0,0,Common Cold
+62,Male,102.7,Normal,Normal,93.4,1,1,1,0,1,0,0,0,Flu
+27,Female,99.0,High,Diabetic,98.7,0,0,0,1,0,0,0,0,Diabetes
+28,Male,103.3,High,Prediabetic,82.6,1,0,1,1,1,1,0,0,Dengue
+60,Male,103.4,Elevated,Normal,53.5,1,0,1,1,1,1,0,1,Dengue
+27,Male,99.0,High,Diabetic,55.1,0,0,0,1,0,0,0,1,Diabetes
+45,Female,103.9,High,Normal,96.9,1,1,1,0,1,1,0,0,Viral Fever
+17,Female,104.3,Elevated,Normal,73.2,1,1,1,1,1,0,1,1,Viral Fever
+36,Male,101.6,Elevated,Prediabetic,93.7,1,1,0,1,1,0,0,0,Flu
+29,Female,99.1,High,Diabetic,77.9,1,0,0,1,0,0,0,1,Diabetes
+42,Female,103.0,Normal,Normal,56.5,1,1,1,1,1,0,1,0,Flu
+10,Female,103.8,High,Normal,21.7,1,1,1,1,1,0,0,0,Flu
+77,Male,102.1,Normal,Prediabetic,68.7,1,1,1,1,1,0,0,0,Flu
+70,Female,98.9,Elevated,Diabetic,52.3,0,0,1,1,1,0,0,0,Diabetes
+24,Male,105.0,Elevated,Normal,89.8,1,0,1,1,1,1,0,1,Dengue
+65,Female,103.4,Normal,Normal,74.5,1,1,1,1,0,0,0,0,Flu
+10,Male,102.6,Normal,Normal,37.3,0,1,1,0,1,0,0,0,Flu
+20,Female,103.6,Normal,Normal,90.5,1,1,1,0,1,1,1,1,Dengue
+69,Male,103.0,Normal,Diabetic,81.8,1,1,1,1,1,0,0,1,Dengue
+49,Female,99.0,High,Normal,64.3,0,0,0,1,1,0,0,1,Hypertension
+13,Female,99.7,Normal,Normal,57.8,1,1,0,1,1,0,0,0,Common Cold
+57,Female,99.9,Normal,Prediabetic,61.3,0,0,1,1,1,1,0,1,Migraine
+34,Female,99.0,High,Diabetic,73.0,0,0,0,1,1,0,0,0,Diabetes
+72,Male,98.9,High,Normal,58.7,0,0,1,1,0,0,0,1,Hypertension
+36,Female,105.5,Elevated,Prediabetic,93.8,1,0,1,1,1,1,0,0,Typhoid
+20,Male,102.8,Normal,Normal,79.5,1,0,1,1,0,1,0,0,Viral Fever
+50,Male,104.7,Elevated,Normal,77.2,1,0,1,1,0,0,1,0,Viral Fever
+15,Male,102.8,Normal,Normal,74.3,1,1,1,1,1,0,0,0,Flu
+49,Female,102.0,Normal,Normal,70.0,1,1,1,1,1,0,1,0,Flu
+53,Male,105.4,Normal,Normal,51.3,1,0,1,1,1,0,0,0,Dengue
+31,Male,99.4,Elevated,Normal,90.4,0,1,1,1,0,0,0,0,Common Cold
+59,Female,99.1,High,Normal,86.3,0,0,1,1,0,0,0,0,Hypertension
+44,Female,99.1,Normal,Normal,86.9,0,1,1,1,0,0,0,0,Common Cold
+26,Male,99.0,High,Diabetic,93.6,0,0,0,1,0,0,0,1,Diabetes
+50,Male,99.6,Normal,Normal,92.0,0,1,1,0,0,0,0,1,Common Cold
+80,Male,102.6,Normal,Normal,58.3,1,1,1,0,1,0,0,0,Flu
+39,Female,99.0,High,Prediabetic,69.0,0,0,1,1,0,0,0,1,Diabetes
+44,Male,104.3,Elevated,Prediabetic,58.5,1,0,1,1,1,0,0,0,Dengue
+42,Male,103.6,Elevated,Prediabetic,92.4,1,0,0,1,1,0,0,0,Viral Fever
+11,Female,103.2,High,Normal,47.4,1,1,1,0,1,0,0,1,Flu
+54,Male,99.5,Elevated,Diabetic,84.8,0,0,1,0,1,1,0,0,Diabetes
+40,Male,99.1,Normal,Normal,73.7,0,0,1,1,1,1,0,1,Migraine
+59,Female,104.0,Elevated,Normal,75.9,1,0,0,1,1,0,0,1,Dengue
+55,Female,99.0,Normal,Prediabetic,93.7,0,0,1,0,1,1,1,1,Migraine
+36,Male,100.2,Normal,Prediabetic,67.4,0,0,1,0,1,0,1,1,Gastritis
+34,Male,104.3,Elevated,Normal,51.1,0,0,0,1,1,0,0,0,Dengue
+69,Male,99.7,Normal,Normal,58.8,0,0,1,0,0,1,1,1,Migraine
+79,Female,99.2,High,Diabetic,79.1,0,0,1,1,0,0,0,0,Diabetes
+73,Female,104.9,Elevated,Normal,76.9,1,0,1,1,1,1,1,1,Typhoid
+54,Female,102.9,Normal,Diabetic,98.9,1,1,1,0,1,0,0,1,Viral Fever
+47,Male,100.4,Normal,Prediabetic,75.5,1,1,0,0,0,1,1,1,Gastritis
+69,Male,103.3,Normal,Normal,66.8,1,0,1,0,1,0,0,1,Viral Fever
+30,Female,100.4,Elevated,Normal,74.4,0,0,0,1,0,1,0,0,Gastritis
+73,Male,104.0,Normal,Normal,88.0,1,0,1,1,1,1,0,1,Typhoid
+69,Female,98.9,Normal,Normal,75.1,0,0,1,0,0,1,1,0,Migraine
+42,Female,104.9,Elevated,Diabetic,93.8,1,0,0,1,1,0,1,1,Dengue
+40,Male,105.6,Elevated,Normal,94.2,1,0,1,1,1,1,1,0,Typhoid
+57,Female,99.0,Normal,Normal,59.7,0,0,1,1,0,0,0,1,Migraine
+34,Male,105.0,Normal,Normal,73.9,1,0,1,1,1,0,1,0,Typhoid
+39,Male,99.8,Elevated,Normal,64.3,0,0,1,0,1,1,0,1,Migraine
+60,Male,102.2,High,Normal,85.4,1,1,1,0,1,0,0,1,Flu
+52,Male,103.1,High,Normal,61.6,1,0,1,1,1,1,0,0,Dengue
+75,Female,99.4,High,Diabetic,59.9,0,0,1,0,1,0,0,0,Hypertension
+73,Male,99.3,Elevated,Prediabetic,67.2,0,0,1,0,1,0,1,0,Diabetes
+37,Male,98.9,Elevated,Normal,65.2,0,1,1,1,1,1,0,0,Common Cold
+71,Female,100.3,Normal,Normal,72.6,1,0,1,0,0,1,1,0,Gastritis
+51,Female,99.2,Elevated,Normal,75.2,1,1,1,1,1,0,0,0,Common Cold
+48,Male,104.0,Normal,Normal,64.7,1,0,1,1,1,1,0,0,Dengue
+45,Female,103.9,Normal,Normal,53.0,1,0,1,1,1,0,1,1,Typhoid
+21,Male,99.7,Normal,Prediabetic,89.2,0,0,0,1,0,1,1,0,Gastritis
+71,Female,98.8,Very High,Prediabetic,63.8,0,0,0,0,1,0,0,1,Hypertension
+43,Male,99.6,Normal,Normal,97.5,1,1,1,0,1,1,0,0,Common Cold
+30,Male,103.3,Elevated,Normal,99.5,1,1,1,1,1,0,0,1,Dengue
+57,Male,99.4,High,Normal,68.4,0,0,1,0,1,0,0,1,Hypertension
+52,Female,99.1,Normal,Diabetic,59.3,0,0,0,1,0,0,0,0,Diabetes
+46,Male,104.9,High,Normal,88.1,1,0,1,1,1,0,0,0,Typhoid
+6,Male,102.0,Normal,Normal,44.3,1,1,1,1,1,0,0,0,Flu
+47,Male,100.4,Normal,Normal,69.5,1,1,0,0,0,1,1,0,Gastritis
+65,Female,103.1,Normal,Normal,66.2,1,1,1,1,1,0,0,0,Flu
+59,Male,99.2,Normal,Normal,87.6,0,0,0,1,0,0,1,0,Gastritis
+14,Male,103.6,Normal,Diabetic,60.0,1,1,1,1,1,0,1,1,Viral Fever
+24,Female,103.9,Normal,Prediabetic,54.7,1,1,1,1,1,1,1,1,Dengue
+30,Male,99.2,High,Normal,66.7,1,0,1,1,0,0,1,1,Migraine
+18,Female,99.4,High,Normal,54.4,0,0,1,1,1,0,0,1,Migraine
+61,Male,98.8,Elevated,Normal,55.4,0,0,1,0,0,0,1,0,Migraine
+33,Male,102.6,Elevated,Normal,72.5,1,0,0,1,0,0,1,0,Viral Fever
+54,Male,99.2,Normal,Diabetic,94.9,0,0,0,1,0,0,0,0,Diabetes
+24,Male,104.4,Normal,Normal,90.1,1,0,1,1,1,0,0,1,Viral Fever
+66,Male,99.2,High,Diabetic,82.1,0,0,0,1,0,0,0,1,Diabetes
+31,Male,99.0,Normal,Normal,73.0,0,0,0,0,1,1,1,0,Gastritis
+44,Female,98.7,High,Normal,76.5,0,0,0,0,0,0,0,0,Hypertension
+45,Male,98.7,Normal,Diabetic,77.3,0,0,1,1,0,0,0,1,Diabetes
+56,Male,103.2,Normal,Normal,96.7,1,1,1,1,1,0,1,1,Flu
+40,Female,100.4,Normal,Diabetic,87.3,0,0,0,1,0,0,1,0,Gastritis
+50,Female,103.8,Normal,Normal,70.4,1,0,1,1,1,0,0,1,Dengue
+64,Female,98.9,High,Normal,82.8,0,1,1,0,1,0,0,0,Hypertension
+66,Female,98.6,Normal,Normal,76.7,0,0,0,0,0,0,1,0,Gastritis
+58,Female,102.4,Normal,Normal,67.5,1,1,1,1,1,0,0,0,Flu
+26,Male,98.9,Elevated,Normal,99.9,1,0,1,0,1,1,0,0,Migraine
+35,Female,98.7,Elevated,Normal,79.5,0,0,1,0,0,0,1,0,Migraine
+32,Female,99.9,Elevated,Normal,94.2,0,0,1,1,0,1,0,1,Migraine
+47,Female,104.0,Elevated,Diabetic,71.9,1,1,1,1,1,0,1,1,Viral Fever
+18,Male,99.6,Elevated,Diabetic,86.0,0,0,1,1,0,0,0,1,Migraine
+9,Male,101.2,Normal,Prediabetic,31.1,1,1,1,1,0,0,0,1,Flu
+30,Female,99.3,Normal,Normal,56.9,0,1,1,1,0,0,0,0,Common Cold
+62,Female,99.8,Elevated,Normal,53.9,1,1,1,1,1,0,0,1,Common Cold
+44,Female,99.3,Normal,Normal,75.3,1,0,0,1,1,0,1,0,Gastritis
+72,Female,104.7,Elevated,Normal,82.6,1,0,0,1,1,1,1,0,Typhoid
+35,Male,98.7,High,Normal,97.9,0,0,0,0,0,1,0,1,Hypertension
+12,Female,103.5,Elevated,Prediabetic,48.4,1,1,1,1,1,1,0,0,Flu
+66,Female,102.2,Normal,Normal,70.9,1,0,0,1,1,0,0,0,Viral Fever
+60,Male,99.1,High,Normal,64.0,0,0,1,1,0,0,0,0,Hypertension
+16,Female,104.9,Normal,Normal,69.0,1,0,1,1,1,0,1,0,Dengue
+47,Female,104.5,Normal,Normal,85.8,1,0,1,1,1,0,0,0,Viral Fever
+20,Female,99.4,Normal,Normal,77.3,1,0,0,1,1,0,1,0,Gastritis
+18,Female,101.3,Normal,Normal,95.9,1,0,1,1,1,1,0,0,Flu
+40,Male,105.1,High,Normal,85.4,0,0,1,1,1,0,1,1,Dengue
+47,Female,99.6,Normal,Normal,95.0,0,0,1,0,0,1,1,1,Migraine
+36,Male,100.2,Normal,Normal,57.4,0,0,0,0,0,0,1,0,Gastritis
+36,Female,104.1,Normal,Normal,68.1,1,0,0,1,1,0,1,0,Viral Fever
+25,Male,103.5,Elevated,Normal,78.8,1,0,0,1,1,1,1,1,Typhoid
+43,Female,102.1,Normal,Normal,95.6,1,0,1,1,1,0,1,0,Viral Fever
+72,Female,100.4,Normal,Normal,72.2,1,0,0,1,0,1,0,0,Gastritis
+26,Male,103.1,Normal,Normal,99.0,1,0,1,1,1,0,1,1,Viral Fever
+37,Female,102.3,Normal,Normal,70.3,1,1,1,1,1,0,1,0,Flu
+47,Male,99.0,Normal,Normal,86.9,0,1,1,0,0,0,1,0,Gastritis
+57,Female,98.9,High,Normal,80.4,0,0,1,0,0,0,0,0,Hypertension
+19,Male,100.2,Normal,Normal,59.0,0,1,0,0,0,0,0,0,Common Cold
+65,Female,99.6,High,Diabetic,49.8,0,0,1,1,1,0,0,0,Diabetes
+59,Female,103.3,High,Prediabetic,75.7,1,0,1,1,1,1,1,1,Dengue
+62,Female,99.9,Normal,Normal,94.0,0,1,1,1,1,1,0,0,Common Cold
+53,Male,105.7,Elevated,Normal,56.9,1,0,1,1,1,1,1,1,Typhoid
+30,Male,105.5,Normal,Normal,69.2,1,1,1,1,1,0,0,1,Dengue
+55,Male,103.2,Normal,Normal,94.6,1,1,0,0,1,0,1,0,Flu
+56,Male,98.8,Normal,Normal,86.7,0,0,1,1,1,1,1,1,Migraine
+21,Male,98.8,Normal,Normal,81.2,0,0,0,0,0,0,0,1,Migraine
+7,Female,100.3,Normal,Normal,44.7,0,1,0,1,0,0,0,0,Common Cold
+45,Female,99.3,High,Normal,53.7,0,0,1,1,0,0,0,1,Hypertension
+69,Male,104.5,Normal,Normal,64.8,1,0,1,1,1,1,1,0,Typhoid
+57,Male,100.2,Normal,Normal,64.3,0,0,0,0,0,1,1,0,Gastritis
+38,Female,99.4,Normal,Normal,59.8,0,0,0,0,1,0,0,0,Migraine
+56,Male,98.8,High,Prediabetic,77.4,0,0,1,1,1,0,0,0,Migraine
+24,Male,104.7,High,Normal,75.3,1,0,1,1,0,1,0,1,Typhoid
+78,Female,99.4,Normal,Diabetic,52.5,0,0,0,1,0,0,1,0,Diabetes
+44,Male,100.2,Elevated,Normal,57.8,1,0,0,0,0,1,1,0,Gastritis
+38,Male,98.8,High,Prediabetic,71.6,0,0,1,1,1,1,1,0,Gastritis
+52,Male,100.5,Normal,Normal,75.5,1,1,1,1,0,0,0,0,Common Cold
+44,Male,98.7,High,Normal,54.4,0,0,0,1,0,0,0,0,Hypertension
+44,Female,104.9,Normal,Diabetic,91.9,1,0,1,1,0,0,0,1,Viral Fever
+70,Male,99.6,High,Diabetic,61.6,0,0,1,1,0,0,0,0,Diabetes
+11,Male,99.6,Elevated,Normal,39.9,1,1,1,1,0,0,0,0,Common Cold
+31,Male,103.8,Normal,Normal,55.7,1,0,1,1,1,0,0,0,Dengue
+66,Male,98.6,High,Normal,53.6,0,0,0,0,0,1,1,0,Hypertension
+35,Male,99.8,Normal,Normal,87.0,1,1,0,1,0,0,0,0,Common Cold
+36,Male,99.4,Normal,Normal,53.3,0,1,0,1,1,0,0,0,Common Cold
+45,Male,102.8,Normal,Normal,51.8,1,1,1,1,1,0,0,0,Flu
+59,Female,98.7,High,Normal,73.9,0,0,1,0,0,0,0,0,Hypertension
+37,Male,99.9,Normal,Normal,81.2,0,0,1,0,0,0,0,1,Migraine
+71,Female,100.4,Normal,Normal,64.7,0,0,1,0,0,1,1,0,Gastritis
+67,Female,104.6,Elevated,Normal,59.2,1,0,1,1,1,1,0,1,Dengue
+66,Female,99.6,High,Diabetic,54.6,0,0,0,1,0,0,0,1,Diabetes
+57,Female,98.9,Normal,Normal,62.4,0,0,1,1,1,0,0,0,Migraine
+45,Male,103.5,Normal,Normal,86.9,1,1,1,1,1,0,1,0,Flu
+68,Female,104.9,High,Prediabetic,87.2,1,0,1,1,1,1,1,0,Typhoid
+47,Male,99.5,High,Diabetic,65.4,0,0,0,0,0,0,0,0,Diabetes
+71,Male,104.2,Normal,Prediabetic,48.0,1,0,1,1,1,1,1,1,Typhoid
+30,Female,103.3,Normal,Diabetic,88.2,1,0,1,1,1,0,0,0,Dengue
+25,Male,99.1,Normal,Normal,83.0,0,0,0,0,0,1,1,1,Gastritis
+19,Male,98.6,Normal,Normal,71.6,0,1,1,0,0,0,0,0,Common Cold
+40,Female,99.1,Very High,Prediabetic,80.1,0,0,1,0,1,0,0,1,Hypertension
+39,Female,99.1,Elevated,Diabetic,92.2,0,0,0,1,0,0,0,0,Diabetes
+46,Female,98.9,Elevated,Normal,62.5,0,1,1,1,1,0,0,0,Common Cold
+38,Male,102.7,Elevated,Normal,57.7,1,1,1,1,1,0,0,0,Flu
+55,Male,99.6,Elevated,Diabetic,53.2,0,0,0,0,0,0,0,0,Diabetes
+62,Female,99.0,High,Prediabetic,84.3,0,0,1,0,1,0,0,0,Hypertension
+62,Female,99.9,Normal,Normal,96.2,0,0,0,0,1,1,1,0,Gastritis
+54,Male,98.7,High,Diabetic,72.4,0,1,1,0,0,0,0,1,Diabetes
+16,Male,103.5,Normal,Normal,45.5,1,0,0,1,1,0,1,0,Viral Fever
+65,Female,99.8,Normal,Normal,66.9,1,1,1,0,1,0,0,0,Common Cold
+28,Male,103.4,Elevated,Normal,91.8,1,0,1,1,1,0,1,0,Dengue
+74,Male,98.8,High,Diabetic,60.0,0,0,1,1,0,1,0,0,Diabetes
+73,Male,100.0,Normal,Normal,65.7,0,0,1,1,1,0,0,0,Gastritis
+28,Female,99.9,Elevated,Normal,79.5,0,1,1,0,0,1,1,0,Common Cold
+34,Male,98.8,Elevated,Normal,54.3,1,0,1,1,1,0,0,1,Migraine
+68,Female,99.2,Normal,Diabetic,87.2,0,0,0,1,0,0,0,0,Diabetes
+55,Male,99.4,Normal,Normal,89.9,1,0,0,1,0,1,1,1,Gastritis
+75,Male,102.7,Normal,Normal,53.7,1,1,1,0,1,0,1,0,Flu
+25,Female,99.8,High,Normal,57.2,1,0,0,1,0,1,1,0,Gastritis
+40,Male,98.7,Elevated,Normal,53.5,0,0,1,1,1,0,0,1,Migraine
+69,Male,99.6,Elevated,Diabetic,88.5,0,0,0,1,0,0,0,0,Diabetes
+14,Male,101.1,High,Normal,65.4,1,1,1,1,0,0,1,0,Flu
+71,Male,103.7,Normal,Prediabetic,67.1,1,1,1,1,1,0,1,0,Flu
+53,Male,104.2,Normal,Normal,66.3,1,1,0,1,0,1,0,0,Viral Fever
+62,Female,101.1,Normal,Normal,65.0,1,1,1,1,1,0,1,1,Flu
+48,Male,102.7,Normal,Normal,67.0,1,1,1,1,1,0,0,0,Flu
+18,Female,103.1,Normal,Normal,83.6,1,0,0,1,1,0,0,0,Viral Fever
+49,Female,102.0,Normal,Normal,94.1,1,1,1,1,1,0,0,1,Flu
+59,Female,105.5,Elevated,Diabetic,63.2,1,0,1,1,1,1,0,1,Dengue
+58,Male,105.0,Normal,Normal,91.3,1,0,1,1,1,0,1,1,Typhoid
+59,Male,99.1,Normal,Normal,81.7,1,0,0,1,0,1,1,0,Gastritis
+49,Male,99.4,High,Diabetic,78.4,0,0,0,0,0,0,0,0,Hypertension
+27,Male,99.7,Elevated,Normal,76.7,0,1,0,1,1,0,0,0,Common Cold
+85,Female,98.6,Very High,Prediabetic,84.6,0,0,1,0,1,0,0,1,Hypertension
+37,Female,99.5,Very High,Normal,56.6,0,0,1,1,0,1,0,1,Hypertension
+55,Female,104.8,Normal,Normal,60.5,1,1,0,1,1,0,0,0,Viral Fever
+57,Male,99.1,High,Diabetic,56.6,0,0,0,1,0,0,1,0,Diabetes
+53,Male,99.4,Normal,Normal,73.5,0,0,1,1,0,1,0,1,Migraine
+53,Female,99.3,High,Prediabetic,75.1,0,0,0,1,0,0,1,0,Hypertension
+32,Male,102.6,Normal,Normal,81.1,1,1,1,1,1,0,0,0,Flu
+42,Female,103.1,Normal,Normal,99.6,1,0,1,1,1,0,1,0,Dengue
+35,Male,99.3,High,Diabetic,77.1,0,0,0,1,0,0,0,0,Diabetes
+46,Male,102.9,High,Normal,57.5,1,1,1,1,1,0,0,0,Flu
+54,Female,104.3,Elevated,Normal,56.0,1,0,0,1,1,0,0,0,Viral Fever
+37,Male,99.5,High,Diabetic,65.1,0,1,0,1,1,0,1,0,Hypertension
+61,Male,99.5,Elevated,Diabetic,98.1,1,0,1,1,0,0,0,0,Diabetes
+52,Male,105.5,Normal,Diabetic,55.4,1,0,0,0,1,0,1,0,Dengue
+48,Female,99.4,High,Diabetic,85.3,0,0,1,1,1,0,1,1,Hypertension
+7,Male,102.3,Elevated,Prediabetic,40.2,1,1,1,1,1,0,0,0,Flu
+40,Male,99.2,High,Prediabetic,78.6,0,0,1,1,0,0,0,1,Hypertension
+43,Female,103.7,Normal,Normal,93.0,1,0,1,1,1,0,0,0,Dengue
+27,Male,102.2,Normal,Normal,72.0,1,0,0,1,1,0,0,0,Viral Fever
+69,Female,98.7,Elevated,Diabetic,74.0,0,0,0,1,0,0,0,0,Diabetes
+73,Male,98.8,High,Prediabetic,66.0,1,0,0,1,1,0,0,0,Hypertension
+35,Male,99.5,Normal,Normal,75.9,0,0,1,0,1,0,1,0,Migraine
+49,Male,104.7,Elevated,Normal,56.0,1,0,1,1,1,1,0,0,Dengue
+14,Female,103.8,High,Normal,59.2,1,0,0,1,0,0,0,0,Typhoid
+41,Male,98.7,High,Diabetic,94.6,0,0,1,0,0,0,0,0,Hypertension
+6,Female,100.0,Normal,Normal,44.1,0,1,1,1,0,0,0,0,Common Cold
+36,Female,105.0,High,Normal,61.4,1,0,1,1,1,0,1,0,Dengue
+36,Female,99.7,Elevated,Diabetic,72.0,0,0,0,0,0,0,1,1,Diabetes
+10,Male,104.6,Elevated,Normal,35.4,1,1,0,1,1,1,1,1,Typhoid
+69,Male,104.2,Elevated,Normal,88.6,1,1,1,1,1,0,0,1,Viral Fever
+17,Female,104.1,High,Prediabetic,71.9,1,0,1,0,0,1,0,0,Dengue
+80,Male,99.3,High,Diabetic,78.3,0,0,0,1,0,0,0,1,Diabetes
+5,Female,99.7,Elevated,Normal,41.9,1,1,0,1,0,1,0,0,Common Cold
+19,Female,104.3,Normal,Normal,96.8,1,0,0,1,0,0,0,0,Typhoid
+27,Female,100.1,Normal,Normal,95.5,0,1,1,1,1,0,0,0,Common Cold
+39,Female,104.8,High,Normal,93.5,1,0,0,1,0,1,1,1,Viral Fever
+61,Male,103.2,Normal,Normal,68.6,1,0,1,0,1,1,1,1,Dengue
+73,Female,103.4,Normal,Normal,71.2,1,1,1,1,1,0,0,0,Flu
+23,Male,103.9,High,Normal,88.9,1,1,1,1,0,0,0,0,Dengue
+69,Female,103.5,Normal,Normal,65.2,1,1,1,1,1,0,0,1,Dengue
+58,Female,105.3,Normal,Prediabetic,70.5,1,0,0,1,1,1,0,0,Typhoid
+20,Female,102.6,Normal,Normal,64.8,1,1,1,1,1,0,0,0,Flu
+16,Female,99.1,Normal,Normal,49.6,0,1,1,0,1,1,1,1,Migraine
+23,Male,100.2,Normal,Normal,87.3,0,0,0,1,1,1,1,0,Gastritis
+42,Female,100.0,High,Normal,62.7,0,0,1,0,0,1,1,1,Gastritis
+83,Male,99.2,High,Normal,62.5,0,0,1,1,0,1,0,0,Hypertension
+73,Male,105.1,Elevated,Normal,80.4,1,0,0,1,1,0,1,0,Typhoid
+26,Female,104.0,High,Normal,61.4,1,1,1,1,1,1,0,1,Dengue
+50,Female,99.1,High,Prediabetic,74.0,0,0,0,0,0,0,0,1,Hypertension
+59,Female,101.1,Normal,Normal,84.9,1,1,1,1,1,0,0,0,Flu
+52,Male,104.8,Elevated,Prediabetic,88.5,1,0,1,1,1,0,0,0,Dengue
+74,Male,99.0,High,Diabetic,58.6,0,0,0,1,0,0,0,1,Diabetes
+11,Female,102.4,Normal,Normal,43.1,1,0,1,1,1,0,0,0,Viral Fever
+37,Female,99.4,Normal,Diabetic,79.4,0,0,0,1,0,1,1,0,Gastritis
+63,Female,99.6,Elevated,Diabetic,75.6,0,0,1,1,0,1,1,0,Diabetes
+67,Female,99.2,High,Normal,80.9,0,0,1,0,0,1,0,1,Hypertension
+35,Female,104.7,Normal,Normal,92.7,1,1,1,1,1,1,1,1,Typhoid
+67,Male,99.3,Normal,Normal,65.3,0,1,1,1,1,0,0,0,Common Cold
+54,Female,100.4,Normal,Normal,57.3,0,1,0,0,0,0,0,0,Common Cold
+29,Female,99.9,Normal,Normal,94.6,0,0,1,1,0,0,1,1,Gastritis
+45,Male,101.1,Normal,Normal,86.1,1,1,1,1,1,0,0,0,Flu
+67,Female,100.3,Elevated,Prediabetic,76.3,0,1,1,0,1,0,0,0,Common Cold
+15,Male,102.3,Normal,Normal,59.0,1,1,0,1,0,0,0,0,Flu
+59,Female,99.1,High,Normal,74.4,0,0,1,0,1,0,1,1,Hypertension
+58,Female,99.2,High,Normal,75.2,0,0,0,1,0,0,0,0,Hypertension
+40,Male,100.4,Normal,Normal,97.8,0,1,0,1,0,0,0,0,Common Cold
+51,Male,99.7,Normal,Normal,56.7,0,1,1,1,1,0,0,0,Common Cold
+54,Male,101.8,Normal,Normal,50.5,1,1,1,1,1,0,0,0,Flu
+30,Male,99.0,High,Normal,87.2,0,0,1,0,0,1,0,1,Migraine
+74,Female,99.3,Elevated,Diabetic,74.2,1,1,1,0,1,0,1,1,Gastritis
+37,Male,104.9,Elevated,Normal,85.2,1,0,0,1,1,0,1,1,Typhoid
+66,Male,99.3,Elevated,Diabetic,63.7,0,0,0,1,1,0,0,0,Diabetes
+36,Female,102.1,Elevated,Normal,84.6,1,1,0,0,0,0,0,0,Flu
+15,Male,102.3,Normal,Normal,50.5,1,0,1,1,0,0,0,0,Viral Fever
+35,Male,99.7,Normal,Normal,92.8,0,1,0,1,0,0,0,0,Common Cold
+59,Male,98.8,High,Prediabetic,97.0,0,0,0,0,0,0,0,1,Hypertension
+57,Female,104.6,Elevated,Normal,75.7,1,0,0,1,1,0,0,0,Viral Fever
+69,Male,104.7,Normal,Normal,54.2,1,0,0,0,0,0,0,1,Viral Fever
+81,Male,99.1,High,Normal,83.1,0,0,1,1,1,0,0,1,Hypertension
+21,Female,99.9,Elevated,Normal,64.2,0,0,1,1,0,0,1,0,Migraine
+52,Male,100.5,Normal,Prediabetic,59.7,0,1,1,1,0,0,0,0,Common Cold
+59,Male,98.7,Normal,Normal,95.8,1,0,1,1,1,1,1,0,Migraine
+44,Female,104.0,Normal,Normal,65.0,1,0,0,1,1,1,0,0,Dengue
+52,Female,99.3,Elevated,Normal,94.7,0,0,1,1,0,1,0,1,Migraine
+40,Male,104.1,Normal,Normal,78.0,1,0,1,1,1,0,1,0,Dengue
+66,Female,104.4,Elevated,Normal,73.2,1,0,1,1,1,1,1,0,Viral Fever
+72,Male,99.0,Normal,Normal,79.1,0,0,1,0,0,0,1,1,Gastritis
+56,Male,105.1,High,Normal,69.3,1,0,1,1,1,1,0,0,Typhoid
+50,Male,103.8,High,Normal,79.8,1,0,1,1,1,1,1,1,Typhoid
+45,Male,103.4,Normal,Normal,89.9,1,0,1,1,0,1,0,0,Viral Fever
+58,Male,99.4,Normal,Diabetic,68.2,0,0,0,0,1,0,1,1,Diabetes
+70,Female,104.6,Normal,Normal,81.8,1,1,1,1,1,0,1,0,Dengue
+39,Female,99.5,Normal,Normal,52.4,0,1,1,1,1,0,0,0,Common Cold
+47,Female,100.2,Normal,Normal,51.0,1,0,1,1,1,0,1,0,Gastritis
+32,Male,100.3,Normal,Normal,67.1,0,0,0,0,0,1,1,1,Gastritis
+41,Male,100.4,Normal,Normal,67.1,0,1,0,0,1,0,0,0,Common Cold
+65,Female,98.7,High,Diabetic,87.8,0,0,1,1,0,0,0,1,Diabetes
+59,Female,105.6,Elevated,Normal,91.7,1,0,1,1,1,0,0,1,Typhoid
+27,Female,100.0,Normal,Normal,83.4,0,0,1,0,0,1,1,1,Migraine
+58,Male,104.3,Normal,Prediabetic,74.2,1,0,1,1,1,0,0,1,Dengue
+66,Male,100.1,Normal,Normal,63.7,1,1,0,1,0,0,0,0,Common Cold
+68,Male,103.5,Normal,Prediabetic,88.9,1,0,1,0,1,1,1,0,Dengue
+48,Male,99.2,High,Diabetic,92.4,1,0,0,1,0,0,0,1,Diabetes
+68,Female,100.5,Normal,Normal,74.4,0,0,0,0,0,0,1,0,Gastritis
+34,Male,103.1,Normal,Diabetic,69.4,1,1,0,1,1,0,1,1,Viral Fever
+12,Female,104.4,Normal,Prediabetic,58.6,1,0,1,1,1,1,0,1,Dengue
+28,Female,102.1,Elevated,Normal,69.0,1,0,0,1,1,0,0,1,Viral Fever
+27,Female,100.3,Normal,Prediabetic,65.7,0,0,0,0,1,1,1,0,Gastritis
+58,Male,102.3,Elevated,Normal,90.4,1,0,1,0,0,0,0,0,Flu
+17,Male,99.7,Normal,Normal,58.7,0,0,1,0,1,1,1,1,Migraine
+61,Male,104.3,Elevated,Normal,72.0,1,0,1,1,1,0,0,0,Dengue
+60,Male,104.1,Normal,Normal,50.8,1,0,1,1,0,1,0,1,Typhoid
+22,Male,99.5,Normal,Normal,61.4,0,0,0,0,0,1,1,0,Gastritis
+68,Female,104.8,Normal,Normal,85.2,1,0,1,1,0,1,1,0,Dengue
+31,Female,98.9,Elevated,Diabetic,90.6,0,0,0,0,0,1,1,0,Gastritis
+18,Female,103.7,Elevated,Prediabetic,75.0,1,0,1,1,1,1,1,1,Typhoid
+42,Male,101.2,Elevated,Normal,79.6,1,1,1,1,1,0,0,1,Flu
+35,Female,98.8,Normal,Normal,57.6,0,0,1,1,0,0,0,1,Migraine
+52,Female,104.1,Normal,Normal,93.1,1,1,1,1,1,0,0,1,Viral Fever
+60,Male,104.3,Normal,Normal,94.9,1,1,1,1,1,1,0,0,Viral Fever
+39,Female,98.9,Normal,Normal,70.7,0,1,1,1,1,0,0,0,Common Cold
+20,Female,100.1,Normal,Normal,75.4,0,1,1,1,0,0,1,0,Gastritis
+52,Male,98.8,Very High,Normal,58.5,0,0,1,1,1,0,0,0,Hypertension
+55,Female,99.1,High,Prediabetic,74.1,0,0,1,1,1,0,0,0,Hypertension
+34,Male,99.1,Normal,Normal,81.6,0,0,1,1,1,1,0,0,Migraine
+44,Male,103.5,Normal,Normal,92.2,1,1,1,1,1,0,0,0,Flu
+19,Male,101.7,Normal,Normal,53.2,1,0,1,1,1,0,0,0,Flu
+22,Female,103.9,Normal,Normal,84.7,1,1,1,1,1,0,0,0,Viral Fever
+64,Male,99.2,High,Normal,73.7,0,0,1,0,0,0,0,0,Hypertension
+28,Male,99.3,Elevated,Diabetic,60.6,0,0,1,0,0,0,0,0,Diabetes
+66,Male,100.5,Normal,Normal,45.3,0,0,1,1,1,1,1,0,Gastritis
+43,Female,103.2,Normal,Normal,80.7,1,1,1,1,1,0,1,0,Flu
+19,Male,104.5,Elevated,Normal,61.2,1,0,1,1,1,0,1,0,Typhoid
+56,Female,102.5,Normal,Normal,91.1,1,1,1,0,1,0,0,0,Flu
+59,Female,104.7,Normal,Normal,94.5,1,0,0,1,1,0,0,0,Viral Fever
+67,Male,105.0,Normal,Normal,53.2,1,1,1,0,1,1,0,1,Dengue
+38,Male,99.5,Normal,Normal,91.4,1,1,0,1,1,0,1,0,Common Cold
+13,Female,104.5,Normal,Normal,51.2,1,1,1,1,1,0,1,0,Viral Fever
+66,Male,98.8,High,Normal,74.5,0,0,1,1,0,0,0,1,Hypertension
+19,Male,99.6,Normal,Prediabetic,66.8,0,1,1,0,1,0,0,0,Common Cold
+45,Male,98.9,High,Normal,58.8,1,0,1,0,0,1,0,1,Migraine
+39,Female,99.6,Elevated,Normal,76.5,0,0,1,0,1,0,1,1,Migraine
+50,Male,98.9,Elevated,Diabetic,51.5,0,0,0,0,0,0,0,1,Diabetes
+32,Male,99.4,Elevated,Diabetic,78.8,0,0,0,0,0,0,0,0,Diabetes
+28,Male,104.4,Normal,Normal,56.4,1,0,1,1,1,1,0,0,Typhoid
+44,Male,99.5,High,Prediabetic,69.3,0,0,0,0,0,0,0,1,Hypertension
+48,Male,99.8,Normal,Diabetic,93.1,0,0,1,1,0,0,0,1,Diabetes
+33,Male,99.7,High,Normal,63.8,0,1,1,0,0,0,1,0,Migraine
+42,Male,100.5,Normal,Normal,90.3,1,1,0,0,1,0,0,1,Common Cold
+35,Female,99.6,High,Diabetic,53.1,0,0,0,1,0,0,0,1,Diabetes
+25,Female,103.5,Normal,Diabetic,68.1,1,1,1,0,1,1,0,1,Dengue
+62,Male,103.7,High,Normal,93.6,1,1,0,1,1,0,0,0,Flu
+44,Female,100.3,Normal,Normal,52.2,0,0,0,0,1,1,1,0,Gastritis
+46,Female,101.9,Elevated,Normal,54.9,1,1,0,1,0,0,0,0,Flu
+75,Male,103.7,High,Normal,54.7,1,0,0,1,1,1,1,1,Typhoid
+58,Male,103.5,Normal,Normal,74.2,1,1,1,1,1,0,0,0,Flu
+54,Male,99.1,Elevated,Diabetic,80.2,0,0,0,0,1,0,0,0,Diabetes
+53,Male,102.0,Elevated,Normal,80.9,1,1,1,1,1,0,0,1,Flu
+67,Female,99.2,High,Diabetic,80.3,0,0,0,0,1,0,0,0,Diabetes
+48,Male,99.9,Normal,Normal,95.6,0,0,0,0,0,0,1,0,Gastritis
+74,Male,99.1,High,Diabetic,88.3,0,0,1,1,1,0,0,0,Hypertension
+36,Female,103.2,Normal,Diabetic,81.4,1,0,1,1,1,0,1,1,Dengue
+38,Female,103.2,Elevated,Prediabetic,83.5,1,0,0,1,1,0,0,1,Dengue
+24,Female,103.6,Normal,Normal,76.6,1,0,1,1,1,1,0,0,Dengue
+35,Female,103.5,Elevated,Normal,86.8,1,0,0,1,1,1,1,0,Typhoid
+47,Female,99.2,Elevated,Normal,77.5,0,0,1,1,0,0,1,1,Migraine
+38,Female,100.3,Elevated,Normal,86.0,0,1,1,1,1,0,0,0,Common Cold
+64,Female,98.9,Elevated,Normal,84.0,0,0,1,1,0,0,0,1,Migraine
+68,Male,104.1,Normal,Diabetic,79.0,1,0,1,1,0,0,0,1,Typhoid
+28,Male,99.2,Normal,Normal,58.8,0,0,1,1,0,0,0,0,Common Cold
+32,Male,105.4,Elevated,Normal,63.0,1,0,1,1,1,1,1,0,Typhoid
+18,Male,99.0,Elevated,Normal,91.7,1,1,1,1,0,0,0,0,Common Cold
+28,Male,103.4,Elevated,Normal,61.2,1,0,1,1,1,0,0,1,Dengue
+70,Male,100.4,Normal,Prediabetic,62.5,0,0,1,1,0,1,1,0,Gastritis
+55,Male,99.7,Normal,Normal,76.1,1,1,1,1,0,0,0,0,Common Cold
+16,Female,98.9,Normal,Prediabetic,60.7,0,0,1,1,1,1,0,1,Migraine
+59,Female,99.8,Elevated,Normal,70.7,0,0,1,0,1,1,0,1,Migraine
+29,Male,99.4,Normal,Diabetic,63.7,0,0,0,0,0,1,1,0,Gastritis
+19,Male,99.3,High,Normal,94.5,0,0,1,1,0,1,0,0,Migraine
+79,Male,105.9,Normal,Normal,65.2,1,1,1,0,1,0,0,1,Typhoid
+36,Male,103.5,Normal,Normal,75.5,1,1,1,1,1,0,0,0,Flu
+62,Female,99.1,Normal,Normal,53.3,0,0,1,1,0,1,0,1,Migraine
+28,Male,105.0,Normal,Normal,70.9,1,0,1,1,0,1,1,0,Dengue
+78,Female,98.7,High,Normal,61.5,0,0,1,0,0,0,0,0,Hypertension
+40,Female,104.4,Elevated,Prediabetic,52.4,1,0,0,1,0,1,0,0,Viral Fever
+80,Female,104.7,Normal,Prediabetic,71.3,1,0,1,1,1,0,1,0,Typhoid
+9,Female,102.3,Normal,Normal,39.0,1,0,1,1,1,0,0,0,Flu
+25,Male,99.2,Elevated,Diabetic,74.8,0,0,0,1,0,1,0,0,Diabetes
+55,Female,98.8,Normal,Normal,58.9,0,1,1,1,1,0,0,0,Common Cold
+65,Female,99.7,Normal,Normal,48.5,0,0,1,0,1,0,1,0,Migraine
+64,Male,102.4,High,Prediabetic,97.1,1,1,0,1,1,0,0,0,Flu
+26,Male,98.9,Normal,Normal,68.7,0,0,1,0,0,1,1,1,Migraine
+62,Female,99.1,Elevated,Normal,89.1,1,0,1,1,0,0,0,1,Migraine
+62,Male,103.2,Normal,Normal,83.7,1,1,1,1,1,0,0,0,Flu
+16,Female,103.6,High,Normal,64.9,1,0,1,1,1,0,0,0,Typhoid
+41,Male,104.7,Normal,Normal,90.0,1,0,1,1,1,0,0,0,Typhoid
+48,Male,99.0,Elevated,Normal,88.8,0,1,1,1,0,0,0,0,Common Cold
+65,Female,99.6,Elevated,Normal,52.4,0,0,1,1,1,0,1,0,Migraine
+19,Female,105.5,Normal,Prediabetic,78.2,1,0,1,1,1,1,1,0,Dengue
+26,Male,99.8,Normal,Normal,62.2,0,0,1,0,0,1,0,0,Migraine
+49,Female,100.0,High,Prediabetic,91.7,0,0,0,1,0,1,1,0,Gastritis
+66,Female,105.0,Normal,Normal,72.6,1,1,0,1,1,0,0,0,Dengue
+68,Female,103.5,Normal,Normal,49.6,1,0,1,1,1,1,1,0,Dengue
+32,Female,99.6,Normal,Normal,81.8,0,1,1,1,1,0,0,0,Common Cold
+40,Male,102.5,Normal,Normal,94.7,1,0,0,1,1,0,0,0,Flu
+68,Female,104.7,Normal,Prediabetic,55.6,1,0,0,1,1,1,1,1,Typhoid
+63,Female,104.6,Normal,Prediabetic,94.1,1,0,1,1,1,1,0,0,Viral Fever
+80,Male,105.8,High,Normal,71.3,1,0,1,1,1,0,1,0,Typhoid
+47,Female,99.9,Normal,Normal,61.0,0,0,0,1,0,1,1,1,Gastritis
+78,Male,98.7,Elevated,Diabetic,51.9,0,0,0,1,0,1,0,1,Diabetes
+39,Male,100.0,Elevated,Normal,70.2,0,0,1,1,0,1,1,0,Migraine
+64,Female,103.4,Normal,Normal,75.6,1,0,1,1,1,0,1,0,Viral Fever
+51,Male,103.1,Elevated,Normal,51.5,1,0,0,1,1,0,0,0,Viral Fever
+43,Male,102.6,Elevated,Prediabetic,67.5,1,1,0,1,1,0,0,1,Viral Fever
+57,Female,99.7,Normal,Normal,87.1,0,0,1,0,0,0,0,0,Migraine
+32,Male,104.1,Normal,Normal,58.6,1,0,0,0,1,1,0,0,Viral Fever
+48,Male,104.6,Elevated,Normal,72.7,1,1,1,1,1,0,1,1,Dengue
+71,Female,103.5,Normal,Prediabetic,84.2,1,1,1,1,1,0,0,0,Flu
+9,Male,101.8,Elevated,Normal,48.7,1,1,1,1,0,0,1,1,Flu
+30,Female,105.9,High,Diabetic,69.5,1,0,1,0,0,0,1,0,Typhoid
+47,Female,103.0,Normal,Prediabetic,54.7,0,1,1,1,1,0,1,0,Flu
+22,Female,100.1,Normal,Normal,72.6,0,1,0,1,0,0,0,1,Common Cold
+53,Female,103.5,Normal,Normal,96.1,1,0,0,1,1,0,0,0,Dengue
+60,Female,104.0,High,Normal,54.2,1,0,1,1,1,1,1,0,Typhoid
+26,Male,103.6,Normal,Diabetic,77.1,1,1,1,1,1,1,1,1,Dengue
+77,Male,99.4,High,Diabetic,73.1,0,0,0,1,1,0,0,1,Hypertension
